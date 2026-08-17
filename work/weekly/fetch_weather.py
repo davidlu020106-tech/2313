@@ -9,7 +9,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, 'data')
-PROXY = 'http://127.0.0.1:7892'
+PROXY = os.environ.get('PROXY', '').strip()
 
 # 城市 -> (lat, lon)
 CITY_COORDS = {
@@ -26,8 +26,12 @@ CITY_COORDS = {
 }
 
 def get(url, tries=3):
+    args = ['curl', '-s', '-m', '30']
+    if PROXY:
+        args += ['-x', PROXY]
+    args.append(url)
     for i in range(tries):
-        r = subprocess.run(['curl', '-s', '-m', '30', '-x', PROXY, url], capture_output=True)
+        r = subprocess.run(args, capture_output=True)
         try:
             return json.loads(r.stdout.decode('utf-8'))
         except json.JSONDecodeError:

@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
 """统一解析三联赛本周赛程+赔率 -> data/matches.json
 
-数据源:
-  - 英超: 本地 sb_20260821/22/23/24.json (ESPN scoreboard, 含 DraftKings 赔率)
-  - 西甲: work/weekly/raw/esp_scoreboard.json (ESPN scoreboard)
-  - 德甲: work/weekly/raw/ger_scoreboard.json (ESPN scoreboard)
+数据源(ESPN scoreboard, 含 DraftKings 赔率, 由 run.py 抓取到 raw/):
+  - 英超: work/weekly/raw/eng_scoreboard.json
+  - 西甲: work/weekly/raw/esp_scoreboard.json
+  - 德甲: work/weekly/raw/ger_scoreboard.json
 """
 import json, sys, os
 sys.stdout.reconfigure(encoding='utf-8')
@@ -94,17 +94,14 @@ def parse_events(path, league_slug, league_name):
     return out
 
 sources = [
-    ('sb_20260821.json', 'eng.1', 'English Premier League'),
-    ('sb_20260822.json', 'eng.1', 'English Premier League'),
-    ('sb_20260823.json', 'eng.1', 'English Premier League'),
-    ('sb_20260824.json', 'eng.1', 'English Premier League'),
+    ('work/weekly/raw/eng_scoreboard.json', 'eng.1', 'English Premier League'),
     ('work/weekly/raw/esp_scoreboard.json', 'esp.1', 'Spanish LALIGA'),
     ('work/weekly/raw/ger_scoreboard.json', 'ger.1', 'German Bundesliga'),
 ]
 
 all_matches = []
 for f, slug, lname in sources:
-    path = os.path.join(WORKSPACE, f) if f.endswith('.json') and not f.startswith('work/') else os.path.join(WORKSPACE, f)
+    path = os.path.join(WORKSPACE, f)
     if not os.path.exists(path):
         print(f'[skip] 找不到 {path}', file=sys.stderr)
         continue

@@ -23,10 +23,12 @@
 
 ```bash
 cd work/weekly
-python run.py        # 一键复现：抓取 → 特征 → 评分 → 报告
+python run.py                                # 直连抓取
+PROXY=http://127.0.0.1:7892 python run.py    # 需要走代理时
 ```
 
-- 需要代理 `127.0.0.1:7892`（在 `run.py` / `fetch_weather.py` 中配置）
+- 抓取 ESPN / Open-Meteo 需联网；代理可选，设环境变量 `PROXY` 即可，不设则直连
+- 英超 / 西甲 / 德甲赛程赔率、上赛季末战绩、天气均由脚本联网抓取
 - 依赖系统命令 `curl`
 - 纯 Python 标准库，无第三方包
 
