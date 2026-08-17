@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add work/weekly/report.md
+          git add work/weekly/report.md README.md
           if git diff --cached --quiet; then
             echo "报告无变化，跳过提交"
           else
