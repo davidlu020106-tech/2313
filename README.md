@@ -19,7 +19,18 @@
 
 > 伤停信息不单独接入：已隐含在赔率价格中。完整可参考要素清单见 `work/weekly/factors.md`。
 
-## 运行
+## 网页一键运行（GitHub Actions，不用装任何东西）
+
+直接在 GitHub 网页上点几下就能跑：
+
+1. 打开仓库的 **Actions** 标签页
+2. 左侧选 **「生成预测报告」**
+3. 点 **Run workflow** → 再点绿色 **Run workflow** 确认
+4. 等 1~2 分钟，报告自动更新回 `work/weekly/report.md`（也可在运行详情页下载 `prediction-report` 附件）
+
+> GitHub 的服务器在海外，直连 ESPN / Open-Meteo，无需代理。
+
+## 本地运行
 
 ```bash
 cd work/weekly

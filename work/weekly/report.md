@@ -1,6 +1,6 @@
 # 本周五大联赛预测排行（英超 / 西甲 / 德甲）
 
-> 生成时间：2026-08-17 05:26 UTC　|　覆盖：2026/27 赛季首轮　|　数据源：ESPN scoreboard（含 DraftKings 赔率）+ transfermarkt 转会数据
+> 生成时间：2026-08-17 05:39 UTC　|　覆盖：2026/27 赛季首轮　|　数据源：ESPN scoreboard（含 DraftKings 赔率）+ transfermarkt 转会数据
 
 ## 一、本周最可能进球排行 TOP 10
 

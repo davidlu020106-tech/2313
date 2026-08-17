@@ -1,0 +1,45 @@
+name: 生成预测报告
+
+on:
+  workflow_dispatch:          # 手动点按钮运行
+  schedule:
+    - cron: '0 4 * * 5'      # 每周五 04:00 UTC 自动跑一次（可选）
+
+permissions:
+  contents: write             # 允许把报告提交回仓库
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 运行预测（抓数据 → 特征 → 评分 → 报告）
+        run: |
+          cd work/weekly
+          python run.py
+
+      - name: 上传报告为附件
+        uses: actions/upload-artifact@v4
+        with:
+          name: prediction-report
+          path: work/weekly/report.md
+          retention-days: 30
+
+      - name: 提交报告回仓库
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add work/weekly/report.md
+          if git diff --cached --quiet; then
+            echo "报告无变化，跳过提交"
+          else
+            git commit -m "chore: 更新预测报告"
+            git push
+          fi
