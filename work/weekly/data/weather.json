@@ -1,0 +1,310 @@
+{
+ "401879301": {
+  "league": "eng.1",
+  "date": "2026-08-21",
+  "match": "Coventry City at Arsenal",
+  "city": "London",
+  "weather": {
+   "precip": 3.6,
+   "temp_max": 21.2,
+   "wind_max": 14.8
+  }
+ },
+ "401879322": {
+  "league": "eng.1",
+  "date": "2026-08-22",
+  "match": "Manchester United at Hull City",
+  "city": "Hull",
+  "weather": {
+   "precip": 0.4,
+   "temp_max": 16.4,
+   "wind_max": 16.9
+  }
+ },
+ "401879300": {
+  "league": "eng.1",
+  "date": "2026-08-22",
+  "match": "Crystal Palace at Everton",
+  "city": "Liverpool",
+  "weather": {
+   "precip": 0.2,
+   "temp_max": 16.7,
+   "wind_max": 14.0
+  }
+ },
+ "401879299": {
+  "league": "eng.1",
+  "date": "2026-08-22",
+  "match": "Sunderland at Ipswich Town",
+  "city": "Ipswich",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 19.0,
+   "wind_max": 18.4
+  }
+ },
+ "401879298": {
+  "league": "eng.1",
+  "date": "2026-08-22",
+  "match": "Leeds United at Nottingham Forest",
+  "city": "Nottingham",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 17.7,
+   "wind_max": 15.8
+  }
+ },
+ "401879321": {
+  "league": "eng.1",
+  "date": "2026-08-22",
+  "match": "Tottenham Hotspur at Brentford",
+  "city": "Brentford",
+  "weather": {
+   "precip": 1.5,
+   "temp_max": 19.8,
+   "wind_max": 11.9
+  }
+ },
+ "401879297": {
+  "league": "eng.1",
+  "date": "2026-08-23",
+  "match": "Aston Villa at Brighton & Hove Albion",
+  "city": "Falmer",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 21.6,
+   "wind_max": 20.1
+  }
+ },
+ "401879320": {
+  "league": "eng.1",
+  "date": "2026-08-23",
+  "match": "AFC Bournemouth at Manchester City",
+  "city": "Manchester",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 19.1,
+   "wind_max": 8.7
+  }
+ },
+ "401879319": {
+  "league": "eng.1",
+  "date": "2026-08-23",
+  "match": "Liverpool at Newcastle United",
+  "city": "Newcastle-upon-Tyne",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 18.4,
+   "wind_max": 14.4
+  }
+ },
+ "401879318": {
+  "league": "eng.1",
+  "date": "2026-08-24",
+  "match": "Chelsea at Fulham",
+  "city": "London",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 24.1,
+   "wind_max": 16.5
+  }
+ },
+ "401882914": {
+  "league": "esp.1",
+  "date": "2026-08-21",
+  "match": "Real Sociedad at Real Betis",
+  "city": "Sevilla",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 31.1,
+   "wind_max": 17.9
+  }
+ },
+ "401882916": {
+  "league": "esp.1",
+  "date": "2026-08-22",
+  "match": "Sevilla at Athletic Club",
+  "city": "Bilbao",
+  "weather": {
+   "precip": 4.8,
+   "temp_max": 18.8,
+   "wind_max": 10.6
+  }
+ },
+ "401882907": {
+  "league": "esp.1",
+  "date": "2026-08-22",
+  "match": "Celta Vigo at Valencia",
+  "city": "Manises",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 35.0,
+   "wind_max": 17.1
+  }
+ },
+ "401882912": {
+  "league": "esp.1",
+  "date": "2026-08-22",
+  "match": "Real Madrid at Espanyol",
+  "city": "Barcelona",
+  "weather": {
+   "precip": 2.25,
+   "temp_max": 29.5,
+   "wind_max": 14.4
+  }
+ },
+ "401882915": {
+  "league": "esp.1",
+  "date": "2026-08-23",
+  "match": "Villarreal at Atlético Madrid",
+  "city": "Madrid",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 22.6,
+   "wind_max": 15.9
+  }
+ },
+ "401882911": {
+  "league": "esp.1",
+  "date": "2026-08-23",
+  "match": "Racing Santander at Getafe",
+  "city": "Getafe",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 23.0,
+   "wind_max": 17.7
+  }
+ },
+ "401882913": {
+  "league": "esp.1",
+  "date": "2026-08-23",
+  "match": "Barcelona at Elche",
+  "city": "Elche",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 32.9,
+   "wind_max": 19.5
+  }
+ },
+ "401882909": {
+  "league": "esp.1",
+  "date": "2026-08-24",
+  "match": "Levante at Osasuna",
+  "city": "Pamplona",
+  "weather": {
+   "precip": 27.9,
+   "temp_max": 24.8,
+   "wind_max": 14.2
+  }
+ },
+ "401882910": {
+  "league": "esp.1",
+  "date": "2026-08-24",
+  "match": "Deportivo at Málaga",
+  "city": "Malaga",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 31.1,
+   "wind_max": 18.3
+  }
+ },
+ "401884817": {
+  "league": "ger.1",
+  "date": "2026-08-28",
+  "match": "VfB Stuttgart at Bayern Munich",
+  "city": "München",
+  "weather": {
+   "precip": 0.3,
+   "temp_max": 26.5,
+   "wind_max": 7.1
+  }
+ },
+ "401884811": {
+  "league": "ger.1",
+  "date": "2026-08-29",
+  "match": "Eintracht Frankfurt at 1. FC Union Berlin",
+  "city": "Berlin",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 24.1,
+   "wind_max": 17.1
+  }
+ },
+ "401884810": {
+  "league": "ger.1",
+  "date": "2026-08-29",
+  "match": "TSG Hoffenheim at FC Cologne",
+  "city": "Cologne",
+  "weather": {
+   "precip": 0.6,
+   "temp_max": 21.2,
+   "wind_max": 15.4
+  }
+ },
+ "401884812": {
+  "league": "ger.1",
+  "date": "2026-08-29",
+  "match": "SC Paderborn 07 at Mainz",
+  "city": "Mainz",
+  "weather": {
+   "precip": 0.0,
+   "temp_max": 24.8,
+   "wind_max": 16.7
+  }
+ },
+ "401884815": {
+  "league": "ger.1",
+  "date": "2026-08-29",
+  "match": "Borussia Mönchengladbach at RB Leipzig",
+  "city": "Leipzig",
+  "weather": {
+   "precip": 0.3,
+   "temp_max": 24.2,
+   "wind_max": 19.6
+  }
+ },
+ "401884809": {
+  "league": "ger.1",
+  "date": "2026-08-29",
+  "match": "Bayer Leverkusen at SV Elversberg",
+  "city": "Spiesen-Elversberg",
+  "weather": {
+   "precip": 0.6,
+   "temp_max": 23.0,
+   "wind_max": 18.1
+  }
+ },
+ "401884816": {
+  "league": "ger.1",
+  "date": "2026-08-29",
+  "match": "Hamburg SV at Borussia Dortmund",
+  "city": "Aue",
+  "weather": {
+   "precip": 3.6,
+   "temp_max": 20.2,
+   "wind_max": 20.8
+  }
+ },
+ "401884814": {
+  "league": "ger.1",
+  "date": "2026-08-30",
+  "match": "Werder Bremen at SC Freiburg",
+  "city": "Freiburg im Breisgau",
+  "weather": {
+   "precip": 0.3,
+   "temp_max": 21.2,
+   "wind_max": 5.5
+  }
+ },
+ "401884813": {
+  "league": "ger.1",
+  "date": "2026-08-30",
+  "match": "Schalke 04 at FC Augsburg",
+  "city": "Augsburg",
+  "weather": {
+   "precip": 3.0,
+   "temp_max": 21.5,
+   "wind_max": 8.8
+  }
+ }
+}

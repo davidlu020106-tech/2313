@@ -1,0 +1,3105 @@
+[
+ {
+  "league": "eng.1",
+  "espn_id": "349",
+  "name": "AFC Bournemouth",
+  "form": "DDWWD",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "NFO",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-19",
+    "opponent": "MNC",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "FUL",
+    "is_home": false,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "CRY",
+    "is_home": true,
+    "gf": 3,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-22",
+    "opponent": "LEE",
+    "is_home": true,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 3,
+   "l": 0,
+   "n": 5,
+   "gf": 8,
+   "ga": 4,
+   "gf_avg": 1.6,
+   "ga_avg": 0.8,
+   "unbeaten": 5,
+   "clean_sheets": 2,
+   "clean_sheet_rate": 0.4,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "359",
+  "name": "Arsenal",
+  "form": "WLWWW",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "CRY",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-18",
+    "opponent": "BUR",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "WHU",
+    "is_home": false,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "FUL",
+    "is_home": true,
+    "gf": 3,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "NEW",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 5,
+   "d": 0,
+   "l": 0,
+   "n": 5,
+   "gf": 8,
+   "ga": 1,
+   "gf_avg": 1.6,
+   "ga_avg": 0.2,
+   "unbeaten": 5,
+   "clean_sheets": 4,
+   "clean_sheet_rate": 0.8,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "362",
+  "name": "Aston Villa",
+  "form": "WWWDW",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "MNC",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-15",
+    "opponent": "LIV",
+    "is_home": true,
+    "gf": 4,
+    "ga": 2,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "BUR",
+    "is_home": false,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "TOT",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "FUL",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 9,
+   "ga": 8,
+   "gf_avg": 1.8,
+   "ga_avg": 1.6,
+   "unbeaten": 3,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "337",
+  "name": "Brentford",
+  "form": "DDLWL",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "LIV",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "CRY",
+    "is_home": true,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "MNC",
+    "is_home": false,
+    "gf": 0,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "WHU",
+    "is_home": true,
+    "gf": 3,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-27",
+    "opponent": "MAN",
+    "is_home": false,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 1,
+   "d": 2,
+   "l": 2,
+   "n": 5,
+   "gf": 7,
+   "ga": 8,
+   "gf_avg": 1.4,
+   "ga_avg": 1.6,
+   "unbeaten": 3,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "331",
+  "name": "Brighton & Hove Albion",
+  "form": "LLWLW",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "MAN",
+    "is_home": true,
+    "gf": 0,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "LEE",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "WOL",
+    "is_home": true,
+    "gf": 3,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "NEW",
+    "is_home": false,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-21",
+    "opponent": "CHE",
+    "is_home": true,
+    "gf": 3,
+    "ga": 0,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 0,
+   "l": 3,
+   "n": 5,
+   "gf": 7,
+   "ga": 7,
+   "gf_avg": 1.4,
+   "ga_avg": 1.4,
+   "unbeaten": 2,
+   "clean_sheets": 2,
+   "clean_sheet_rate": 0.4,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "363",
+  "name": "Chelsea",
+  "form": "LWLDL",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "SUN",
+    "is_home": false,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-19",
+    "opponent": "TOT",
+    "is_home": true,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "LIV",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-04",
+    "opponent": "NFO",
+    "is_home": true,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-21",
+    "opponent": "BHA",
+    "is_home": false,
+    "gf": 0,
+    "ga": 3,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 1,
+   "d": 1,
+   "l": 3,
+   "n": 5,
+   "gf": 5,
+   "ga": 10,
+   "gf_avg": 1.0,
+   "ga_avg": 2.0,
+   "unbeaten": 2,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "388",
+  "name": "Coventry City",
+  "form": "WWWDD",
+  "recent_official": [],
+  "stat": {
+   "w": 0,
+   "d": 0,
+   "l": 0,
+   "n": 0,
+   "gf": 0,
+   "ga": 0,
+   "gf_avg": null,
+   "ga_avg": null,
+   "unbeaten": 0,
+   "clean_sheets": 0,
+   "clean_sheet_rate": null,
+   "last_match_date": null
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "384",
+  "name": "Crystal Palace",
+  "form": "WLDLD",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "ARS",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "BRE",
+    "is_home": false,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-13",
+    "opponent": "MNC",
+    "is_home": false,
+    "gf": 0,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "EVE",
+    "is_home": true,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "BOU",
+    "is_home": false,
+    "gf": 0,
+    "ga": 3,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 0,
+   "d": 2,
+   "l": 3,
+   "n": 5,
+   "gf": 5,
+   "ga": 12,
+   "gf_avg": 1.0,
+   "ga_avg": 2.4,
+   "unbeaten": 2,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "368",
+  "name": "Everton",
+  "form": "LLDDL",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "TOT",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "SUN",
+    "is_home": true,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "CRY",
+    "is_home": false,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-04",
+    "opponent": "MNC",
+    "is_home": true,
+    "gf": 3,
+    "ga": 3,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "WHU",
+    "is_home": false,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 0,
+   "d": 2,
+   "l": 3,
+   "n": 5,
+   "gf": 7,
+   "ga": 11,
+   "gf_avg": 1.4,
+   "ga_avg": 2.2,
+   "unbeaten": 2,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "370",
+  "name": "Fulham",
+  "form": "WDLLW",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "NEW",
+    "is_home": true,
+    "gf": 2,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "WOL",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "BOU",
+    "is_home": true,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "ARS",
+    "is_home": false,
+    "gf": 0,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "AVL",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 4,
+   "ga": 5,
+   "gf_avg": 0.8,
+   "ga_avg": 1.0,
+   "unbeaten": 3,
+   "clean_sheets": 2,
+   "clean_sheet_rate": 0.4,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "306",
+  "name": "Hull City",
+  "form": "WWDWL",
+  "recent_official": [],
+  "stat": {
+   "w": 0,
+   "d": 0,
+   "l": 0,
+   "n": 0,
+   "gf": 0,
+   "ga": 0,
+   "gf_avg": null,
+   "ga_avg": null,
+   "unbeaten": 0,
+   "clean_sheets": 0,
+   "clean_sheet_rate": null,
+   "last_match_date": null
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "373",
+  "name": "Ipswich Town",
+  "form": "WDDWD",
+  "recent_official": [],
+  "stat": {
+   "w": 0,
+   "d": 0,
+   "l": 0,
+   "n": 0,
+   "gf": 0,
+   "ga": 0,
+   "gf_avg": null,
+   "ga_avg": null,
+   "unbeaten": 0,
+   "clean_sheets": 0,
+   "clean_sheet_rate": null,
+   "last_match_date": null
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "357",
+  "name": "Leeds United",
+  "form": "LWDWL",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "WHU",
+    "is_home": false,
+    "gf": 0,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "BHA",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-11",
+    "opponent": "TOT",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-01",
+    "opponent": "BUR",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-22",
+    "opponent": "BOU",
+    "is_home": false,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 2,
+   "l": 1,
+   "n": 5,
+   "gf": 7,
+   "ga": 7,
+   "gf_avg": 1.4,
+   "ga_avg": 1.4,
+   "unbeaten": 4,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "364",
+  "name": "Liverpool",
+  "form": "DLDLW",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "BRE",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-15",
+    "opponent": "AVL",
+    "is_home": false,
+    "gf": 2,
+    "ga": 4,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "CHE",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "MAN",
+    "is_home": false,
+    "gf": 2,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "CRY",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 1,
+   "d": 2,
+   "l": 2,
+   "n": 5,
+   "gf": 9,
+   "ga": 10,
+   "gf_avg": 1.8,
+   "ga_avg": 2.0,
+   "unbeaten": 3,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "382",
+  "name": "Manchester City",
+  "form": "LDWWW",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "AVL",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-19",
+    "opponent": "BOU",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-13",
+    "opponent": "CRY",
+    "is_home": true,
+    "gf": 3,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "BRE",
+    "is_home": true,
+    "gf": 3,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-04",
+    "opponent": "EVE",
+    "is_home": false,
+    "gf": 3,
+    "ga": 3,
+    "res": "D"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 2,
+   "l": 1,
+   "n": 5,
+   "gf": 11,
+   "ga": 6,
+   "gf_avg": 2.2,
+   "ga_avg": 1.2,
+   "unbeaten": 4,
+   "clean_sheets": 2,
+   "clean_sheet_rate": 0.4,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "360",
+  "name": "Manchester United",
+  "form": "WWDWW",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "BHA",
+    "is_home": false,
+    "gf": 3,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "NFO",
+    "is_home": true,
+    "gf": 3,
+    "ga": 2,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "SUN",
+    "is_home": false,
+    "gf": 0,
+    "ga": 0,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "LIV",
+    "is_home": true,
+    "gf": 3,
+    "ga": 2,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-27",
+    "opponent": "BRE",
+    "is_home": true,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 4,
+   "d": 1,
+   "l": 0,
+   "n": 5,
+   "gf": 11,
+   "ga": 5,
+   "gf_avg": 2.2,
+   "ga_avg": 1.0,
+   "unbeaten": 5,
+   "clean_sheets": 2,
+   "clean_sheet_rate": 0.4,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "361",
+  "name": "Newcastle United",
+  "form": "LWDWL",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "FUL",
+    "is_home": false,
+    "gf": 0,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "WHU",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "NFO",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "BHA",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "ARS",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 7,
+   "ga": 6,
+   "gf_avg": 1.4,
+   "ga_avg": 1.2,
+   "unbeaten": 3,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "393",
+  "name": "Nottingham Forest",
+  "form": "DLDLW",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "BOU",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "MAN",
+    "is_home": false,
+    "gf": 2,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "NEW",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-04",
+    "opponent": "CHE",
+    "is_home": false,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-24",
+    "opponent": "SUN",
+    "is_home": false,
+    "gf": 5,
+    "ga": 0,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 2,
+   "l": 1,
+   "n": 5,
+   "gf": 12,
+   "ga": 6,
+   "gf_avg": 2.4,
+   "ga_avg": 1.2,
+   "unbeaten": 4,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "366",
+  "name": "Sunderland",
+  "form": "WWDDL",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "CHE",
+    "is_home": true,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "EVE",
+    "is_home": false,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "MAN",
+    "is_home": true,
+    "gf": 0,
+    "ga": 0,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "WOL",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-24",
+    "opponent": "NFO",
+    "is_home": true,
+    "gf": 0,
+    "ga": 5,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 2,
+   "l": 1,
+   "n": 5,
+   "gf": 6,
+   "ga": 8,
+   "gf_avg": 1.2,
+   "ga_avg": 1.6,
+   "unbeaten": 4,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "eng.1",
+  "espn_id": "367",
+  "name": "Tottenham Hotspur",
+  "form": "WLDWW",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "EVE",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-19",
+    "opponent": "CHE",
+    "is_home": false,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-11",
+    "opponent": "LEE",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "AVL",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "WOL",
+    "is_home": false,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 1,
+   "l": 1,
+   "n": 5,
+   "gf": 6,
+   "ga": 4,
+   "gf_avg": 1.2,
+   "ga_avg": 0.8,
+   "unbeaten": 4,
+   "clean_sheets": 2,
+   "clean_sheet_rate": 0.4,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "93",
+  "name": "Athletic Club",
+  "form": "LDLLW",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "RMA",
+    "is_home": false,
+    "gf": 2,
+    "ga": 4,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "CEL",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-13",
+    "opponent": "ESP",
+    "is_home": false,
+    "gf": 0,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "VAL",
+    "is_home": true,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "ALA",
+    "is_home": false,
+    "gf": 4,
+    "ga": 2,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 1,
+   "d": 1,
+   "l": 3,
+   "n": 5,
+   "gf": 7,
+   "ga": 10,
+   "gf_avg": 1.4,
+   "ga_avg": 2.0,
+   "unbeaten": 2,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "1068",
+  "name": "Atlético Madrid",
+  "form": "LWWLL",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "VIL",
+    "is_home": false,
+    "gf": 1,
+    "ga": 5,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "GIR",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-12",
+    "opponent": "OSA",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "CEL",
+    "is_home": true,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "VAL",
+    "is_home": false,
+    "gf": 2,
+    "ga": 0,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 0,
+   "l": 2,
+   "n": 5,
+   "gf": 6,
+   "ga": 7,
+   "gf_avg": 1.2,
+   "ga_avg": 1.4,
+   "unbeaten": 3,
+   "clean_sheets": 2,
+   "clean_sheet_rate": 0.4,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "83",
+  "name": "Barcelona",
+  "form": "LWLWW",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "VAL",
+    "is_home": false,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "BET",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-13",
+    "opponent": "ALA",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "RMA",
+    "is_home": true,
+    "gf": 2,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "OSA",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 0,
+   "l": 2,
+   "n": 5,
+   "gf": 8,
+   "ga": 6,
+   "gf_avg": 1.6,
+   "ga_avg": 1.2,
+   "unbeaten": 3,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "85",
+  "name": "Celta Vigo",
+  "form": "WDLWW",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "SEV",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "ATH",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-12",
+    "opponent": "LEV",
+    "is_home": true,
+    "gf": 2,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "ATM",
+    "is_home": false,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "ELC",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 1,
+   "l": 1,
+   "n": 5,
+   "gf": 8,
+   "ga": 5,
+   "gf_avg": 1.6,
+   "ga_avg": 1.0,
+   "unbeaten": 4,
+   "clean_sheets": 2,
+   "clean_sheet_rate": 0.4,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "90",
+  "name": "Deportivo",
+  "form": "LWWWW",
+  "recent_official": [],
+  "stat": {
+   "w": 0,
+   "d": 0,
+   "l": 0,
+   "n": 0,
+   "gf": 0,
+   "ga": 0,
+   "gf_avg": null,
+   "ga_avg": null,
+   "unbeaten": 0,
+   "clean_sheets": 0,
+   "clean_sheet_rate": null,
+   "last_match_date": null
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "3751",
+  "name": "Elche",
+  "form": "DWLDL",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "GIR",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "GET",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-12",
+    "opponent": "BET",
+    "is_home": false,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "ALA",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "CEL",
+    "is_home": false,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 1,
+   "d": 2,
+   "l": 2,
+   "n": 5,
+   "gf": 5,
+   "ga": 7,
+   "gf_avg": 1.0,
+   "ga_avg": 1.4,
+   "unbeaten": 3,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "88",
+  "name": "Espanyol",
+  "form": "WDWWL",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "RSO",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "OSA",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-13",
+    "opponent": "ATH",
+    "is_home": true,
+    "gf": 2,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "SEV",
+    "is_home": false,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "RMA",
+    "is_home": true,
+    "gf": 0,
+    "ga": 2,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 6,
+   "ga": 6,
+   "gf_avg": 1.2,
+   "ga_avg": 1.2,
+   "unbeaten": 3,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "2922",
+  "name": "Getafe",
+  "form": "LWLWD",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "OSA",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "ELC",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-13",
+    "opponent": "MLL",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "OVI",
+    "is_home": false,
+    "gf": 0,
+    "ga": 0,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "RAY",
+    "is_home": true,
+    "gf": 0,
+    "ga": 2,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 4,
+   "ga": 4,
+   "gf_avg": 0.8,
+   "ga_avg": 0.8,
+   "unbeaten": 3,
+   "clean_sheets": 2,
+   "clean_sheet_rate": 0.4,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "1538",
+  "name": "Levante",
+  "form": "LLWWW",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "BET",
+    "is_home": false,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "MLL",
+    "is_home": true,
+    "gf": 2,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-12",
+    "opponent": "CEL",
+    "is_home": false,
+    "gf": 3,
+    "ga": 2,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-08",
+    "opponent": "OSA",
+    "is_home": true,
+    "gf": 3,
+    "ga": 2,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "VIL",
+    "is_home": false,
+    "gf": 1,
+    "ga": 5,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 0,
+   "l": 2,
+   "n": 5,
+   "gf": 10,
+   "ga": 11,
+   "gf_avg": 2.0,
+   "ga_avg": 2.2,
+   "unbeaten": 3,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "99",
+  "name": "Málaga",
+  "form": "WDDWW",
+  "recent_official": [],
+  "stat": {
+   "w": 0,
+   "d": 0,
+   "l": 0,
+   "n": 0,
+   "gf": 0,
+   "ga": 0,
+   "gf_avg": null,
+   "ga_avg": null,
+   "unbeaten": 0,
+   "clean_sheets": 0,
+   "clean_sheet_rate": null,
+   "last_match_date": null
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "97",
+  "name": "Osasuna",
+  "form": "LLLLL",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "GET",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "ESP",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-12",
+    "opponent": "ATM",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-08",
+    "opponent": "LEV",
+    "is_home": false,
+    "gf": 2,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "BAR",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 0,
+   "d": 0,
+   "l": 5,
+   "n": 5,
+   "gf": 5,
+   "ga": 10,
+   "gf_avg": 1.0,
+   "ga_avg": 2.0,
+   "unbeaten": 0,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "87",
+  "name": "Racing Santander",
+  "form": "DWDWW",
+  "recent_official": [],
+  "stat": {
+   "w": 0,
+   "d": 0,
+   "l": 0,
+   "n": 0,
+   "gf": 0,
+   "ga": 0,
+   "gf_avg": null,
+   "ga_avg": null,
+   "unbeaten": 0,
+   "clean_sheets": 0,
+   "clean_sheet_rate": null,
+   "last_match_date": null
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "244",
+  "name": "Real Betis",
+  "form": "WLWDW",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "LEV",
+    "is_home": true,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "BAR",
+    "is_home": false,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-12",
+    "opponent": "ELC",
+    "is_home": true,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "RSO",
+    "is_home": false,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "OVI",
+    "is_home": true,
+    "gf": 3,
+    "ga": 0,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 1,
+   "l": 1,
+   "n": 5,
+   "gf": 10,
+   "ga": 7,
+   "gf_avg": 2.0,
+   "ga_avg": 1.4,
+   "unbeaten": 4,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "86",
+  "name": "Real Madrid",
+  "form": "WWWLW",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "ATH",
+    "is_home": true,
+    "gf": 4,
+    "ga": 2,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "SEV",
+    "is_home": false,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-14",
+    "opponent": "OVI",
+    "is_home": true,
+    "gf": 2,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "BAR",
+    "is_home": false,
+    "gf": 0,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "ESP",
+    "is_home": false,
+    "gf": 2,
+    "ga": 0,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 4,
+   "d": 0,
+   "l": 1,
+   "n": 5,
+   "gf": 9,
+   "ga": 4,
+   "gf_avg": 1.8,
+   "ga_avg": 0.8,
+   "unbeaten": 4,
+   "clean_sheets": 3,
+   "clean_sheet_rate": 0.6,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "89",
+  "name": "Real Sociedad",
+  "form": "DLDDL",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "ESP",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "VAL",
+    "is_home": true,
+    "gf": 3,
+    "ga": 4,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-14",
+    "opponent": "GIR",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "BET",
+    "is_home": true,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-04",
+    "opponent": "SEV",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 0,
+   "d": 3,
+   "l": 2,
+   "n": 5,
+   "gf": 7,
+   "ga": 9,
+   "gf_avg": 1.4,
+   "ga_avg": 1.8,
+   "unbeaten": 3,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "243",
+  "name": "Sevilla",
+  "form": "WLLWW",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "CEL",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "RMA",
+    "is_home": true,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-13",
+    "opponent": "VIL",
+    "is_home": false,
+    "gf": 3,
+    "ga": 2,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "ESP",
+    "is_home": true,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-04",
+    "opponent": "RSO",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 0,
+   "l": 2,
+   "n": 5,
+   "gf": 6,
+   "ga": 5,
+   "gf_avg": 1.2,
+   "ga_avg": 1.0,
+   "unbeaten": 3,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "94",
+  "name": "Valencia",
+  "form": "WWDWL",
+  "recent_official": [
+   {
+    "date": "2026-05-23",
+    "opponent": "BAR",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "RSO",
+    "is_home": false,
+    "gf": 4,
+    "ga": 3,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-14",
+    "opponent": "RAY",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "ATH",
+    "is_home": false,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "ATM",
+    "is_home": true,
+    "gf": 0,
+    "ga": 2,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 1,
+   "l": 1,
+   "n": 5,
+   "gf": 9,
+   "ga": 7,
+   "gf_avg": 1.8,
+   "ga_avg": 1.4,
+   "unbeaten": 4,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-23"
+  }
+ },
+ {
+  "league": "esp.1",
+  "espn_id": "102",
+  "name": "Villarreal",
+  "form": "DWLLD",
+  "recent_official": [
+   {
+    "date": "2026-05-24",
+    "opponent": "ATM",
+    "is_home": true,
+    "gf": 5,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-17",
+    "opponent": "RAY",
+    "is_home": false,
+    "gf": 0,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-13",
+    "opponent": "SEV",
+    "is_home": true,
+    "gf": 2,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "MLL",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "LEV",
+    "is_home": true,
+    "gf": 5,
+    "ga": 1,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 13,
+   "ga": 8,
+   "gf_avg": 2.6,
+   "ga_avg": 1.6,
+   "unbeaten": 3,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-24"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "598",
+  "name": "1. FC Union Berlin",
+  "form": "WWDLL",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "FCA",
+    "is_home": true,
+    "gf": 4,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "M05",
+    "is_home": false,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "KOE",
+    "is_home": true,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-24",
+    "opponent": "RBL",
+    "is_home": false,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-18",
+    "opponent": "WOB",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 11,
+   "ga": 8,
+   "gf_avg": 2.2,
+   "ga_avg": 1.6,
+   "unbeaten": 3,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "131",
+  "name": "Bayer Leverkusen",
+  "form": "DLWWL",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "HSV",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "VFB",
+    "is_home": false,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "RBL",
+    "is_home": true,
+    "gf": 4,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "KOE",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-18",
+    "opponent": "FCA",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 9,
+   "ga": 8,
+   "gf_avg": 1.8,
+   "ga_avg": 1.6,
+   "unbeaten": 3,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "132",
+  "name": "Bayern Munich",
+  "form": "WWWDD",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "KOE",
+    "is_home": true,
+    "gf": 5,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "WOB",
+    "is_home": false,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "HDH",
+    "is_home": true,
+    "gf": 3,
+    "ga": 3,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "M05",
+    "is_home": false,
+    "gf": 4,
+    "ga": 3,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-19",
+    "opponent": "VFB",
+    "is_home": true,
+    "gf": 4,
+    "ga": 2,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 4,
+   "d": 1,
+   "l": 0,
+   "n": 5,
+   "gf": 17,
+   "ga": 9,
+   "gf_avg": 3.4,
+   "ga_avg": 1.8,
+   "unbeaten": 5,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "124",
+  "name": "Borussia Dortmund",
+  "form": "LWWLW",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "SVW",
+    "is_home": false,
+    "gf": 2,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-08",
+    "opponent": "SGE",
+    "is_home": true,
+    "gf": 3,
+    "ga": 2,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "BMG",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-26",
+    "opponent": "SCF",
+    "is_home": true,
+    "gf": 4,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-18",
+    "opponent": "TSG",
+    "is_home": false,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 0,
+   "l": 2,
+   "n": 5,
+   "gf": 10,
+   "ga": 5,
+   "gf_avg": 2.0,
+   "ga_avg": 1.0,
+   "unbeaten": 3,
+   "clean_sheets": 2,
+   "clean_sheet_rate": 0.4,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "268",
+  "name": "Borussia Mönchengladbach",
+  "form": "WLWDD",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "TSG",
+    "is_home": true,
+    "gf": 4,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "FCA",
+    "is_home": false,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "DOR",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "WOB",
+    "is_home": false,
+    "gf": 0,
+    "ga": 0,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-19",
+    "opponent": "M05",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 2,
+   "l": 1,
+   "n": 5,
+   "gf": 7,
+   "ga": 4,
+   "gf_avg": 1.4,
+   "ga_avg": 0.8,
+   "unbeaten": 4,
+   "clean_sheets": 3,
+   "clean_sheet_rate": 0.6,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "125",
+  "name": "Eintracht Frankfurt",
+  "form": "DLLDL",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "VFB",
+    "is_home": true,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-08",
+    "opponent": "DOR",
+    "is_home": false,
+    "gf": 2,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "HSV",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "FCA",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-18",
+    "opponent": "RBL",
+    "is_home": true,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 0,
+   "d": 2,
+   "l": 3,
+   "n": 5,
+   "gf": 7,
+   "ga": 11,
+   "gf_avg": 1.4,
+   "ga_avg": 2.2,
+   "unbeaten": 2,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "3841",
+  "name": "FC Augsburg",
+  "form": "LWWDW",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "FCU",
+    "is_home": false,
+    "gf": 0,
+    "ga": 4,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "BMG",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "SVW",
+    "is_home": false,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "SGE",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-18",
+    "opponent": "B04",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 1,
+   "l": 1,
+   "n": 5,
+   "gf": 9,
+   "ga": 8,
+   "gf_avg": 1.8,
+   "ga_avg": 1.6,
+   "unbeaten": 4,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "122",
+  "name": "FC Cologne",
+  "form": "LLDLD",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "MUN",
+    "is_home": false,
+    "gf": 1,
+    "ga": 5,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "HDH",
+    "is_home": true,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "FCU",
+    "is_home": false,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "B04",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-17",
+    "opponent": "STP",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   }
+  ],
+  "stat": {
+   "w": 0,
+   "d": 2,
+   "l": 3,
+   "n": 5,
+   "gf": 6,
+   "ga": 13,
+   "gf_avg": 1.2,
+   "ga_avg": 2.6,
+   "unbeaten": 2,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "127",
+  "name": "Hamburg SV",
+  "form": "DWWLL",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "B04",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "SCF",
+    "is_home": true,
+    "gf": 3,
+    "ga": 2,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "SGE",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "TSG",
+    "is_home": true,
+    "gf": 1,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-18",
+    "opponent": "SVW",
+    "is_home": false,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 8,
+   "ga": 9,
+   "gf_avg": 1.6,
+   "ga_avg": 1.8,
+   "unbeaten": 3,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "2950",
+  "name": "Mainz",
+  "form": "WLWLD",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "HDH",
+    "is_home": false,
+    "gf": 2,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "FCU",
+    "is_home": true,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "STP",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "MUN",
+    "is_home": true,
+    "gf": 3,
+    "ga": 4,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-19",
+    "opponent": "BMG",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 9,
+   "ga": 9,
+   "gf_avg": 1.8,
+   "ga_avg": 1.8,
+   "unbeaten": 3,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "11420",
+  "name": "RB Leipzig",
+  "form": "LWLWW",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "SCF",
+    "is_home": false,
+    "gf": 1,
+    "ga": 4,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "STP",
+    "is_home": true,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "B04",
+    "is_home": false,
+    "gf": 1,
+    "ga": 4,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-24",
+    "opponent": "FCU",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-18",
+    "opponent": "SGE",
+    "is_home": false,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 0,
+   "l": 2,
+   "n": 5,
+   "gf": 10,
+   "ga": 11,
+   "gf_avg": 2.0,
+   "ga_avg": 2.2,
+   "unbeaten": 3,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "126",
+  "name": "SC Freiburg",
+  "form": "LWLWD",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "RBL",
+    "is_home": true,
+    "gf": 4,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-10",
+    "opponent": "HSV",
+    "is_home": false,
+    "gf": 2,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-03",
+    "opponent": "WOB",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-26",
+    "opponent": "DOR",
+    "is_home": false,
+    "gf": 0,
+    "ga": 4,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-19",
+    "opponent": "HDH",
+    "is_home": true,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 2,
+   "d": 1,
+   "l": 2,
+   "n": 5,
+   "gf": 9,
+   "ga": 10,
+   "gf_avg": 1.8,
+   "ga_avg": 2.0,
+   "unbeaten": 3,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "3307",
+  "name": "SC Paderborn 07",
+  "form": "WDWDL",
+  "recent_official": [],
+  "stat": {
+   "w": 0,
+   "d": 0,
+   "l": 0,
+   "n": 0,
+   "gf": 0,
+   "ga": 0,
+   "gf_avg": null,
+   "ga_avg": null,
+   "unbeaten": 0,
+   "clean_sheets": 0,
+   "clean_sheet_rate": null,
+   "last_match_date": null
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "10388",
+  "name": "SV Elversberg",
+  "form": "WLWDW",
+  "recent_official": [],
+  "stat": {
+   "w": 0,
+   "d": 0,
+   "l": 0,
+   "n": 0,
+   "gf": 0,
+   "ga": 0,
+   "gf_avg": null,
+   "ga_avg": null,
+   "unbeaten": 0,
+   "clean_sheets": 0,
+   "clean_sheet_rate": null,
+   "last_match_date": null
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "133",
+  "name": "Schalke 04",
+  "form": "WLWWW",
+  "recent_official": [],
+  "stat": {
+   "w": 0,
+   "d": 0,
+   "l": 0,
+   "n": 0,
+   "gf": 0,
+   "ga": 0,
+   "gf_avg": null,
+   "ga_avg": null,
+   "unbeaten": 0,
+   "clean_sheets": 0,
+   "clean_sheet_rate": null,
+   "last_match_date": null
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "7911",
+  "name": "TSG Hoffenheim",
+  "form": "LWDWW",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "BMG",
+    "is_home": false,
+    "gf": 0,
+    "ga": 4,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "SVW",
+    "is_home": true,
+    "gf": 1,
+    "ga": 0,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "VFB",
+    "is_home": true,
+    "gf": 3,
+    "ga": 3,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-25",
+    "opponent": "HSV",
+    "is_home": false,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-04-18",
+    "opponent": "DOR",
+    "is_home": true,
+    "gf": 2,
+    "ga": 1,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 3,
+   "d": 1,
+   "l": 1,
+   "n": 5,
+   "gf": 8,
+   "ga": 9,
+   "gf_avg": 1.6,
+   "ga_avg": 1.8,
+   "unbeaten": 4,
+   "clean_sheets": 1,
+   "clean_sheet_rate": 0.2,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "134",
+  "name": "VfB Stuttgart",
+  "form": "LDWDD",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "SGE",
+    "is_home": false,
+    "gf": 2,
+    "ga": 2,
+    "res": "D"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "B04",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "TSG",
+    "is_home": false,
+    "gf": 3,
+    "ga": 3,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-26",
+    "opponent": "SVW",
+    "is_home": true,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-19",
+    "opponent": "MUN",
+    "is_home": false,
+    "gf": 2,
+    "ga": 4,
+    "res": "L"
+   }
+  ],
+  "stat": {
+   "w": 1,
+   "d": 3,
+   "l": 1,
+   "n": 5,
+   "gf": 11,
+   "ga": 11,
+   "gf_avg": 2.2,
+   "ga_avg": 2.2,
+   "unbeaten": 4,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-16"
+  }
+ },
+ {
+  "league": "ger.1",
+  "espn_id": "137",
+  "name": "Werder Bremen",
+  "form": "LLLDW",
+  "recent_official": [
+   {
+    "date": "2026-05-16",
+    "opponent": "DOR",
+    "is_home": true,
+    "gf": 0,
+    "ga": 2,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-09",
+    "opponent": "TSG",
+    "is_home": false,
+    "gf": 0,
+    "ga": 1,
+    "res": "L"
+   },
+   {
+    "date": "2026-05-02",
+    "opponent": "FCA",
+    "is_home": true,
+    "gf": 1,
+    "ga": 3,
+    "res": "L"
+   },
+   {
+    "date": "2026-04-26",
+    "opponent": "VFB",
+    "is_home": false,
+    "gf": 1,
+    "ga": 1,
+    "res": "D"
+   },
+   {
+    "date": "2026-04-18",
+    "opponent": "HSV",
+    "is_home": true,
+    "gf": 3,
+    "ga": 1,
+    "res": "W"
+   }
+  ],
+  "stat": {
+   "w": 1,
+   "d": 1,
+   "l": 3,
+   "n": 5,
+   "gf": 5,
+   "ga": 8,
+   "gf_avg": 1.0,
+   "ga_avg": 1.6,
+   "unbeaten": 2,
+   "clean_sheets": 0,
+   "clean_sheet_rate": 0.0,
+   "last_match_date": "2026-05-16"
+  }
+ }
+]

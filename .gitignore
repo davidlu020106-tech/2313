@@ -1,0 +1,30 @@
+# Reasonix 工作区元数据
+.reasonix/
+
+# 本机环境配置
+reasonix.toml
+
+# 根目录历史遗留杂项（非本项目产出）
+_fmz_tree.txt
+ts.json
+posts*.json
+pr*.json
+pr_raw.txt
+raw_*.bin
+t1.out
+t2.out
+out_json*.txt
+espn_*.json
+routes.json
+*.html
+
+# 抓取原始快照（run.py 可重新抓取）
+work/weekly/raw/
+
+# Python
+__pycache__/
+*.pyc
+
+# 大文件快照（历史抓取）
+work/tm/*.html
+work/tm/*.zip

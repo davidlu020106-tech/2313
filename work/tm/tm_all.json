@@ -1,0 +1,802 @@
+[
+ {
+  "season": "2020/21",
+  "rank": 1,
+  "club": "Chelsea FC",
+  "expenditure": 267.2,
+  "income": 56.55,
+  "balance": -210.65
+ },
+ {
+  "season": "2020/21",
+  "rank": 2,
+  "club": "Manchester City",
+  "expenditure": 167.4,
+  "income": 64.0,
+  "balance": -103.4
+ },
+ {
+  "season": "2020/21",
+  "rank": 3,
+  "club": "Leeds United",
+  "expenditure": 127.8,
+  "income": 0.0,
+  "balance": -127.8
+ },
+ {
+  "season": "2020/21",
+  "rank": 4,
+  "club": "Tottenham Hotspur",
+  "expenditure": 110.5,
+  "income": 13.3,
+  "balance": -97.2
+ },
+ {
+  "season": "2020/21",
+  "rank": 5,
+  "club": "Aston Villa",
+  "expenditure": 85.55,
+  "income": 2.77,
+  "balance": -82.78
+ },
+ {
+  "season": "2020/21",
+  "rank": 6,
+  "club": "Wolverhampton Wanderers",
+  "expenditure": 84.59,
+  "income": 79.2,
+  "balance": -5.39
+ },
+ {
+  "season": "2020/21",
+  "rank": 7,
+  "club": "Arsenal FC",
+  "expenditure": 84.0,
+  "income": 19.15,
+  "balance": -64.85
+ },
+ {
+  "season": "2020/21",
+  "rank": 8,
+  "club": "Liverpool FC",
+  "expenditure": 80.45,
+  "income": 17.2,
+  "balance": -63.25
+ },
+ {
+  "season": "2020/21",
+  "rank": 9,
+  "club": "Everton FC",
+  "expenditure": 74.37,
+  "income": 4.43,
+  "balance": -69.95
+ },
+ {
+  "season": "2020/21",
+  "rank": 10,
+  "club": "Sheffield United",
+  "expenditure": 62.7,
+  "income": 0.0,
+  "balance": -62.7
+ },
+ {
+  "season": "2020/21",
+  "rank": 11,
+  "club": "Manchester United",
+  "expenditure": 62.65,
+  "income": 15.5,
+  "balance": -47.15
+ },
+ {
+  "season": "2020/21",
+  "rank": 12,
+  "club": "Leicester City",
+  "expenditure": 59.4,
+  "income": 51.77,
+  "balance": -7.63
+ },
+ {
+  "season": "2020/21",
+  "rank": 13,
+  "club": "West Bromwich Albion",
+  "expenditure": 40.45,
+  "income": 8.1,
+  "balance": -32.35
+ },
+ {
+  "season": "2020/21",
+  "rank": 14,
+  "club": "Newcastle United",
+  "expenditure": 38.75,
+  "income": 0.78,
+  "balance": -37.97
+ },
+ {
+  "season": "2020/21",
+  "rank": 15,
+  "club": "Southampton FC",
+  "expenditure": 37.3,
+  "income": 26.3,
+  "balance": -11.0
+ },
+ {
+  "season": "2020/21",
+  "rank": 16,
+  "club": "Fulham FC",
+  "expenditure": 37.25,
+  "income": 0.0,
+  "balance": -37.25
+ },
+ {
+  "season": "2020/21",
+  "rank": 17,
+  "club": "Crystal Palace",
+  "expenditure": 28.9,
+  "income": 20.0,
+  "balance": -8.9
+ },
+ {
+  "season": "2020/21",
+  "rank": 18,
+  "club": "West Ham United",
+  "expenditure": 27.7,
+  "income": 22.8,
+  "balance": -4.9
+ },
+ {
+  "season": "2020/21",
+  "rank": 19,
+  "club": "Brighton & Hove Albion",
+  "expenditure": 26.4,
+  "income": 20.6,
+  "balance": -5.8
+ },
+ {
+  "season": "2020/21",
+  "rank": 20,
+  "club": "Burnley FC",
+  "expenditure": 1.1,
+  "income": 2.3,
+  "balance": 1.2
+ },
+ {
+  "season": "2021/22",
+  "rank": 1,
+  "club": "Arsenal FC",
+  "expenditure": 165.6,
+  "income": 30.9,
+  "balance": -134.7
+ },
+ {
+  "season": "2021/22",
+  "rank": 2,
+  "club": "Manchester United",
+  "expenditure": 142.0,
+  "income": 30.1,
+  "balance": -111.9
+ },
+ {
+  "season": "2021/22",
+  "rank": 3,
+  "club": "Chelsea FC",
+  "expenditure": 118.0,
+  "income": 157.59,
+  "balance": 39.59
+ },
+ {
+  "season": "2021/22",
+  "rank": 4,
+  "club": "Manchester City",
+  "expenditure": 117.5,
+  "income": 38.8,
+  "balance": -78.7
+ },
+ {
+  "season": "2021/22",
+  "rank": 5,
+  "club": "Aston Villa",
+  "expenditure": 99.8,
+  "income": 127.0,
+  "balance": 27.2
+ },
+ {
+  "season": "2021/22",
+  "rank": 6,
+  "club": "West Ham United",
+  "expenditure": 74.5,
+  "income": 3.24,
+  "balance": -71.27
+ },
+ {
+  "season": "2021/22",
+  "rank": 7,
+  "club": "Crystal Palace",
+  "expenditure": 73.44,
+  "income": 0.0,
+  "balance": -73.44
+ },
+ {
+  "season": "2021/22",
+  "rank": 8,
+  "club": "Leicester City",
+  "expenditure": 67.6,
+  "income": 4.0,
+  "balance": -63.6
+ },
+ {
+  "season": "2021/22",
+  "rank": 9,
+  "club": "Tottenham Hotspur",
+  "expenditure": 66.9,
+  "income": 32.7,
+  "balance": -34.2
+ },
+ {
+  "season": "2021/22",
+  "rank": 10,
+  "club": "Norwich City",
+  "expenditure": 63.55,
+  "income": 38.4,
+  "balance": -25.15
+ },
+ {
+  "season": "2021/22",
+  "rank": 11,
+  "club": "Southampton FC",
+  "expenditure": 63.4,
+  "income": 60.35,
+  "balance": -3.05
+ },
+ {
+  "season": "2021/22",
+  "rank": 12,
+  "club": "Leeds United",
+  "expenditure": 59.3,
+  "income": 0.0,
+  "balance": -59.3
+ },
+ {
+  "season": "2021/22",
+  "rank": 13,
+  "club": "Brighton & Hove Albion",
+  "expenditure": 57.58,
+  "income": 63.8,
+  "balance": 6.22
+ },
+ {
+  "season": "2021/22",
+  "rank": 14,
+  "club": "Liverpool FC",
+  "expenditure": 40.0,
+  "income": 29.55,
+  "balance": -10.45
+ },
+ {
+  "season": "2021/22",
+  "rank": 15,
+  "club": "Brentford FC",
+  "expenditure": 38.2,
+  "income": 1.0,
+  "balance": -37.2
+ },
+ {
+  "season": "2021/22",
+  "rank": 16,
+  "club": "Wolverhampton Wanderers",
+  "expenditure": 32.3,
+  "income": 31.8,
+  "balance": -0.5
+ },
+ {
+  "season": "2021/22",
+  "rank": 17,
+  "club": "Burnley FC",
+  "expenditure": 31.9,
+  "income": 10.5,
+  "balance": -21.4
+ },
+ {
+  "season": "2021/22",
+  "rank": 18,
+  "club": "Newcastle United",
+  "expenditure": 29.4,
+  "income": 0.0,
+  "balance": -29.4
+ },
+ {
+  "season": "2021/22",
+  "rank": 19,
+  "club": "Watford FC",
+  "expenditure": 18.8,
+  "income": 12.85,
+  "balance": -5.95
+ },
+ {
+  "season": "2021/22",
+  "rank": 20,
+  "club": "Everton FC",
+  "expenditure": 2.0,
+  "income": 16.0,
+  "balance": 14.0
+ },
+ {
+  "season": "2022/23",
+  "rank": 1,
+  "club": "Chelsea FC",
+  "expenditure": 300.75,
+  "income": 56.56,
+  "balance": -244.19
+ },
+ {
+  "season": "2022/23",
+  "rank": 2,
+  "club": "Manchester United",
+  "expenditure": 239.67,
+  "income": 23.65,
+  "balance": -216.02
+ },
+ {
+  "season": "2022/23",
+  "rank": 3,
+  "club": "West Ham United",
+  "expenditure": 184.6,
+  "income": 17.8,
+  "balance": -166.8
+ },
+ {
+  "season": "2022/23",
+  "rank": 4,
+  "club": "Tottenham Hotspur",
+  "expenditure": 173.7,
+  "income": 38.75,
+  "balance": -134.95
+ },
+ {
+  "season": "2022/23",
+  "rank": 5,
+  "club": "Nottingham Forest",
+  "expenditure": 165.05,
+  "income": 5.0,
+  "balance": -160.05
+ },
+ {
+  "season": "2022/23",
+  "rank": 6,
+  "club": "Manchester City",
+  "expenditure": 144.0,
+  "income": 159.97,
+  "balance": 15.97
+ },
+ {
+  "season": "2022/23",
+  "rank": 7,
+  "club": "Newcastle United",
+  "expenditure": 143.5,
+  "income": 2.9,
+  "balance": -140.6
+ },
+ {
+  "season": "2022/23",
+  "rank": 8,
+  "club": "Wolverhampton Wanderers",
+  "expenditure": 141.0,
+  "income": 59.1,
+  "balance": -81.9
+ },
+ {
+  "season": "2022/23",
+  "rank": 9,
+  "club": "Arsenal FC",
+  "expenditure": 131.4,
+  "income": 23.8,
+  "balance": -107.6
+ },
+ {
+  "season": "2022/23",
+  "rank": 10,
+  "club": "Leeds United",
+  "expenditure": 110.14,
+  "income": 113.0,
+  "balance": 2.86
+ },
+ {
+  "season": "2022/23",
+  "rank": 11,
+  "club": "Liverpool FC",
+  "expenditure": 98.9,
+  "income": 80.1,
+  "balance": -18.8
+ },
+ {
+  "season": "2022/23",
+  "rank": 12,
+  "club": "Southampton FC",
+  "expenditure": 90.96,
+  "income": 5.5,
+  "balance": -85.46
+ },
+ {
+  "season": "2022/23",
+  "rank": 13,
+  "club": "Everton FC",
+  "expenditure": 83.07,
+  "income": 58.0,
+  "balance": -25.07
+ },
+ {
+  "season": "2022/23",
+  "rank": 14,
+  "club": "Aston Villa",
+  "expenditure": 70.0,
+  "income": 42.0,
+  "balance": -28.0
+ },
+ {
+  "season": "2022/23",
+  "rank": 15,
+  "club": "Fulham FC",
+  "expenditure": 66.3,
+  "income": 25.4,
+  "balance": -40.9
+ },
+ {
+  "season": "2022/23",
+  "rank": 16,
+  "club": "Brentford FC",
+  "expenditure": 48.25,
+  "income": 3.6,
+  "balance": -44.65
+ },
+ {
+  "season": "2022/23",
+  "rank": 17,
+  "club": "Brighton & Hove Albion",
+  "expenditure": 45.7,
+  "income": 114.4,
+  "balance": 68.7
+ },
+ {
+  "season": "2022/23",
+  "rank": 18,
+  "club": "Crystal Palace",
+  "expenditure": 34.6,
+  "income": 5.46,
+  "balance": -29.15
+ },
+ {
+  "season": "2022/23",
+  "rank": 19,
+  "club": "AFC Bournemouth",
+  "expenditure": 26.9,
+  "income": 0.0,
+  "balance": -26.9
+ },
+ {
+  "season": "2022/23",
+  "rank": 20,
+  "club": "Leicester City",
+  "expenditure": 17.0,
+  "income": 81.4,
+  "balance": 64.4
+ },
+ {
+  "season": "2023/24",
+  "rank": 1,
+  "club": "Chelsea FC",
+  "expenditure": 448.1,
+  "income": 275.2,
+  "balance": -172.9
+ },
+ {
+  "season": "2023/24",
+  "rank": 2,
+  "club": "Tottenham Hotspur",
+  "expenditure": 247.1,
+  "income": 117.2,
+  "balance": -129.9
+ },
+ {
+  "season": "2023/24",
+  "rank": 3,
+  "club": "Manchester City",
+  "expenditure": 241.1,
+  "income": 131.8,
+  "balance": -109.3
+ },
+ {
+  "season": "2023/24",
+  "rank": 4,
+  "club": "Arsenal FC",
+  "expenditure": 235.1,
+  "income": 69.2,
+  "balance": -165.9
+ },
+ {
+  "season": "2023/24",
+  "rank": 5,
+  "club": "Manchester United",
+  "expenditure": 212.7,
+  "income": 60.77,
+  "balance": -151.93
+ },
+ {
+  "season": "2023/24",
+  "rank": 6,
+  "club": "Liverpool FC",
+  "expenditure": 172.0,
+  "income": 60.7,
+  "balance": -111.3
+ },
+ {
+  "season": "2023/24",
+  "rank": 7,
+  "club": "Newcastle United",
+  "expenditure": 156.3,
+  "income": 44.6,
+  "balance": -111.7
+ },
+ {
+  "season": "2023/24",
+  "rank": 8,
+  "club": "West Ham United",
+  "expenditure": 137.55,
+  "income": 157.2,
+  "balance": 19.65
+ },
+ {
+  "season": "2023/24",
+  "rank": 9,
+  "club": "AFC Bournemouth",
+  "expenditure": 129.89,
+  "income": 1.5,
+  "balance": -128.39
+ },
+ {
+  "season": "2023/24",
+  "rank": 10,
+  "club": "Nottingham Forest",
+  "expenditure": 124.13,
+  "income": 64.82,
+  "balance": -59.31
+ },
+ {
+  "season": "2023/24",
+  "rank": 11,
+  "club": "Burnley FC",
+  "expenditure": 111.05,
+  "income": 3.8,
+  "balance": -107.25
+ },
+ {
+  "season": "2023/24",
+  "rank": 12,
+  "club": "Brighton & Hove Albion",
+  "expenditure": 97.7,
+  "income": 189.0,
+  "balance": 91.3
+ },
+ {
+  "season": "2023/24",
+  "rank": 13,
+  "club": "Wolverhampton Wanderers",
+  "expenditure": 94.0,
+  "income": 169.2,
+  "balance": 75.2
+ },
+ {
+  "season": "2023/24",
+  "rank": 14,
+  "club": "Aston Villa",
+  "expenditure": 93.0,
+  "income": 32.55,
+  "balance": -60.45
+ },
+ {
+  "season": "2023/24",
+  "rank": 15,
+  "club": "Fulham FC",
+  "expenditure": 68.47,
+  "income": 52.6,
+  "balance": -15.87
+ },
+ {
+  "season": "2023/24",
+  "rank": 16,
+  "club": "Brentford FC",
+  "expenditure": 64.85,
+  "income": 10.25,
+  "balance": -54.6
+ },
+ {
+  "season": "2023/24",
+  "rank": 17,
+  "club": "Sheffield United",
+  "expenditure": 64.45,
+  "income": 30.9,
+  "balance": -33.55
+ },
+ {
+  "season": "2023/24",
+  "rank": 18,
+  "club": "Everton FC",
+  "expenditure": 40.5,
+  "income": 82.8,
+  "balance": 42.3
+ },
+ {
+  "season": "2023/24",
+  "rank": 19,
+  "club": "Crystal Palace",
+  "expenditure": 38.7,
+  "income": 0.0,
+  "balance": -38.7
+ },
+ {
+  "season": "2023/24",
+  "rank": 20,
+  "club": "Luton Town",
+  "expenditure": 22.75,
+  "income": 0.3,
+  "balance": -22.45
+ },
+ {
+  "season": "2024/25",
+  "rank": 1,
+  "club": "Chelsea FC",
+  "expenditure": 244.4,
+  "income": 208.8,
+  "balance": -35.6
+ },
+ {
+  "season": "2024/25",
+  "rank": 2,
+  "club": "Brighton & Hove Albion",
+  "expenditure": 231.2,
+  "income": 49.24,
+  "balance": -181.96
+ },
+ {
+  "season": "2024/25",
+  "rank": 3,
+  "club": "Manchester United",
+  "expenditure": 217.6,
+  "income": 129.6,
+  "balance": -88.0
+ },
+ {
+  "season": "2024/25",
+  "rank": 4,
+  "club": "Aston Villa",
+  "expenditure": 176.2,
+  "income": 145.0,
+  "balance": -31.2
+ },
+ {
+  "season": "2024/25",
+  "rank": 5,
+  "club": "Tottenham Hotspur",
+  "expenditure": 154.85,
+  "income": 56.3,
+  "balance": -98.55
+ },
+ {
+  "season": "2024/25",
+  "rank": 6,
+  "club": "West Ham United",
+  "expenditure": 144.4,
+  "income": 46.15,
+  "balance": -98.25
+ },
+ {
+  "season": "2024/25",
+  "rank": 7,
+  "club": "Ipswich Town",
+  "expenditure": 126.49,
+  "income": 1.65,
+  "balance": -124.84
+ },
+ {
+  "season": "2024/25",
+  "rank": 8,
+  "club": "AFC Bournemouth",
+  "expenditure": 122.67,
+  "income": 66.09,
+  "balance": -56.59
+ },
+ {
+  "season": "2024/25",
+  "rank": 9,
+  "club": "Southampton FC",
+  "expenditure": 121.4,
+  "income": 41.59,
+  "balance": -79.81
+ },
+ {
+  "season": "2024/25",
+  "rank": 10,
+  "club": "Arsenal FC",
+  "expenditure": 107.6,
+  "income": 83.79,
+  "balance": -23.81
+ },
+ {
+  "season": "2024/25",
+  "rank": 11,
+  "club": "Nottingham Forest",
+  "expenditure": 105.5,
+  "income": 86.7,
+  "balance": -18.8
+ },
+ {
+  "season": "2024/25",
+  "rank": 12,
+  "club": "Brentford FC",
+  "expenditure": 97.9,
+  "income": 74.5,
+  "balance": -23.4
+ },
+ {
+  "season": "2024/25",
+  "rank": 13,
+  "club": "Fulham FC",
+  "expenditure": 91.55,
+  "income": 68.8,
+  "balance": -22.75
+ },
+ {
+  "season": "2024/25",
+  "rank": 14,
+  "club": "Leicester City",
+  "expenditure": 88.05,
+  "income": 35.4,
+  "balance": -52.65
+ },
+ {
+  "season": "2024/25",
+  "rank": 15,
+  "club": "Crystal Palace",
+  "expenditure": 77.7,
+  "income": 100.7,
+  "balance": 23.0
+ },
+ {
+  "season": "2024/25",
+  "rank": 16,
+  "club": "Wolverhampton Wanderers",
+  "expenditure": 69.4,
+  "income": 112.5,
+  "balance": 43.1
+ },
+ {
+  "season": "2024/25",
+  "rank": 17,
+  "club": "Newcastle United",
+  "expenditure": 68.2,
+  "income": 76.2,
+  "balance": 8.0
+ },
+ {
+  "season": "2024/25",
+  "rank": 18,
+  "club": "Everton FC",
+  "expenditure": 50.64,
+  "income": 84.15,
+  "balance": 33.51
+ },
+ {
+  "season": "2024/25",
+  "rank": 19,
+  "club": "Liverpool FC",
+  "expenditure": 42.0,
+  "income": 47.0,
+  "balance": 5.0
+ },
+ {
+  "season": "2024/25",
+  "rank": 20,
+  "club": "Manchester City",
+  "expenditure": 25.0,
+  "income": 141.7,
+  "balance": 116.7
+ }
+]

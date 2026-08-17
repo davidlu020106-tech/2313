@@ -1,0 +1,842 @@
+[
+ {
+  "season": "2021/22",
+  "club": "Atlético de Madrid",
+  "expenditure": 80.0,
+  "income": 8.75,
+  "net": 71.25
+ },
+ {
+  "season": "2021/22",
+  "club": "Villarreal CF",
+  "expenditure": 54.5,
+  "income": 12.84,
+  "net": 41.66
+ },
+ {
+  "season": "2021/22",
+  "club": "Sevilla FC",
+  "expenditure": 38.5,
+  "income": 28.5,
+  "net": 10.0
+ },
+ {
+  "season": "2021/22",
+  "club": "Real Madrid",
+  "expenditure": 31.0,
+  "income": 78.0,
+  "net": -47.0
+ },
+ {
+  "season": "2021/22",
+  "club": "Getafe CF",
+  "expenditure": 14.66,
+  "income": 21.0,
+  "net": -6.34
+ },
+ {
+  "season": "2021/22",
+  "club": "FC Barcelona",
+  "expenditure": 14.5,
+  "income": 95.36,
+  "net": -80.86
+ },
+ {
+  "season": "2021/22",
+  "club": "Valencia CF",
+  "expenditure": 11.2,
+  "income": 0.0,
+  "net": 11.2
+ },
+ {
+  "season": "2021/22",
+  "club": "Celta de Vigo",
+  "expenditure": 10.02,
+  "income": 1.8,
+  "net": 8.219999999999999
+ },
+ {
+  "season": "2021/22",
+  "club": "RCD Mallorca",
+  "expenditure": 9.5,
+  "income": 9.0,
+  "net": 0.5
+ },
+ {
+  "season": "2021/22",
+  "club": "CA Osasuna",
+  "expenditure": 8.7,
+  "income": 0.0,
+  "net": 8.7
+ },
+ {
+  "season": "2021/22",
+  "club": "Elche CF",
+  "expenditure": 8.2,
+  "income": 0.0,
+  "net": 8.2
+ },
+ {
+  "season": "2021/22",
+  "club": "Granada CF",
+  "expenditure": 6.74,
+  "income": 3.0,
+  "net": 3.74
+ },
+ {
+  "season": "2021/22",
+  "club": "Cádiz CF",
+  "expenditure": 5.9,
+  "income": 0.0,
+  "net": 5.9
+ },
+ {
+  "season": "2021/22",
+  "club": "RCD Espanyol Barcelona",
+  "expenditure": 5.5,
+  "income": 0.0,
+  "net": 5.5
+ },
+ {
+  "season": "2021/22",
+  "club": "Rayo Vallecano",
+  "expenditure": 4.3,
+  "income": 2.2,
+  "net": 2.0999999999999996
+ },
+ {
+  "season": "2021/22",
+  "club": "Real Betis Balompié",
+  "expenditure": 4.21,
+  "income": 14.0,
+  "net": -9.79
+ },
+ {
+  "season": "2021/22",
+  "club": "Real Sociedad",
+  "expenditure": 2.5,
+  "income": 0.96,
+  "net": 1.54
+ },
+ {
+  "season": "2021/22",
+  "club": "Deportivo Alavés",
+  "expenditure": 1.15,
+  "income": 3.5,
+  "net": -2.35
+ },
+ {
+  "season": "2021/22",
+  "club": "Levante UD",
+  "expenditure": 0.875,
+  "income": 0.0,
+  "net": 0.875
+ },
+ {
+  "season": "2021/22",
+  "club": "Athletic Bilbao",
+  "expenditure": 0.0,
+  "income": 0.0,
+  "net": 0.0
+ },
+ {
+  "season": "2022/23",
+  "club": "FC Barcelona",
+  "expenditure": 159.0,
+  "income": 35.5,
+  "net": 123.5
+ },
+ {
+  "season": "2022/23",
+  "club": "Real Madrid",
+  "expenditure": 80.0,
+  "income": 101.5,
+  "net": -21.5
+ },
+ {
+  "season": "2022/23",
+  "club": "Real Sociedad",
+  "expenditure": 55.0,
+  "income": 88.0,
+  "net": -33.0
+ },
+ {
+  "season": "2022/23",
+  "club": "UD Almería",
+  "expenditure": 37.0,
+  "income": 20.0,
+  "net": 17.0
+ },
+ {
+  "season": "2022/23",
+  "club": "Sevilla FC",
+  "expenditure": 29.0,
+  "income": 91.5,
+  "net": -62.5
+ },
+ {
+  "season": "2022/23",
+  "club": "Atlético de Madrid",
+  "expenditure": 26.5,
+  "income": 14.95,
+  "net": 11.55
+ },
+ {
+  "season": "2022/23",
+  "club": "Celta de Vigo",
+  "expenditure": 25.73,
+  "income": 17.0,
+  "net": 8.73
+ },
+ {
+  "season": "2022/23",
+  "club": "Real Betis Balompié",
+  "expenditure": 20.4,
+  "income": 1.25,
+  "net": 19.15
+ },
+ {
+  "season": "2022/23",
+  "club": "Girona FC",
+  "expenditure": 20.0,
+  "income": 0.75,
+  "net": 19.25
+ },
+ {
+  "season": "2022/23",
+  "club": "RCD Mallorca",
+  "expenditure": 17.3,
+  "income": 4.2,
+  "net": 13.100000000000001
+ },
+ {
+  "season": "2022/23",
+  "club": "Getafe CF",
+  "expenditure": 15.75,
+  "income": 20.5,
+  "net": -4.75
+ },
+ {
+  "season": "2022/23",
+  "club": "Rayo Vallecano",
+  "expenditure": 14.3,
+  "income": 0.0,
+  "net": 14.3
+ },
+ {
+  "season": "2022/23",
+  "club": "Elche CF",
+  "expenditure": 12.96,
+  "income": 7.4,
+  "net": 5.5600000000000005
+ },
+ {
+  "season": "2022/23",
+  "club": "Valencia CF",
+  "expenditure": 12.5,
+  "income": 54.6,
+  "net": -42.1
+ },
+ {
+  "season": "2022/23",
+  "club": "Real Valladolid CF",
+  "expenditure": 11.3,
+  "income": 1.3,
+  "net": 10.0
+ },
+ {
+  "season": "2022/23",
+  "club": "RCD Espanyol Barcelona",
+  "expenditure": 7.4,
+  "income": 17.8,
+  "net": -10.4
+ },
+ {
+  "season": "2022/23",
+  "club": "Cádiz CF",
+  "expenditure": 6.9,
+  "income": 0.0,
+  "net": 6.9
+ },
+ {
+  "season": "2022/23",
+  "club": "Villarreal CF",
+  "expenditure": 6.48,
+  "income": 20.6,
+  "net": -14.120000000000001
+ },
+ {
+  "season": "2022/23",
+  "club": "CA Osasuna",
+  "expenditure": 2.0,
+  "income": 0.25,
+  "net": 1.75
+ },
+ {
+  "season": "2022/23",
+  "club": "Athletic Bilbao",
+  "expenditure": 0.0,
+  "income": 0.0,
+  "net": 0.0
+ },
+ {
+  "season": "2023/24",
+  "club": "Real Madrid",
+  "expenditure": 161.5,
+  "income": 13.0,
+  "net": 148.5
+ },
+ {
+  "season": "2023/24",
+  "club": "UD Almería",
+  "expenditure": 54.75,
+  "income": 49.7,
+  "net": 5.049999999999997
+ },
+ {
+  "season": "2023/24",
+  "club": "Atlético de Madrid",
+  "expenditure": 35.7,
+  "income": 98.6,
+  "net": -62.89999999999999
+ },
+ {
+  "season": "2023/24",
+  "club": "Sevilla FC",
+  "expenditure": 32.0,
+  "income": 26.6,
+  "net": 5.399999999999999
+ },
+ {
+  "season": "2023/24",
+  "club": "RCD Mallorca",
+  "expenditure": 28.7,
+  "income": 22.0,
+  "net": 6.699999999999999
+ },
+ {
+  "season": "2023/24",
+  "club": "Celta de Vigo",
+  "expenditure": 26.7,
+  "income": 46.2,
+  "net": -19.500000000000004
+ },
+ {
+  "season": "2023/24",
+  "club": "Rayo Vallecano",
+  "expenditure": 22.3,
+  "income": 5.7,
+  "net": 16.6
+ },
+ {
+  "season": "2023/24",
+  "club": "Girona FC",
+  "expenditure": 22.25,
+  "income": 17.9,
+  "net": 4.350000000000001
+ },
+ {
+  "season": "2023/24",
+  "club": "Real Sociedad",
+  "expenditure": 17.4,
+  "income": 7.8,
+  "net": 9.599999999999998
+ },
+ {
+  "season": "2023/24",
+  "club": "Granada CF",
+  "expenditure": 14.54,
+  "income": 6.3,
+  "net": 8.239999999999998
+ },
+ {
+  "season": "2023/24",
+  "club": "Villarreal CF",
+  "expenditure": 12.5,
+  "income": 113.0,
+  "net": -100.5
+ },
+ {
+  "season": "2023/24",
+  "club": "Getafe CF",
+  "expenditure": 11.0,
+  "income": 6.54,
+  "net": 4.46
+ },
+ {
+  "season": "2023/24",
+  "club": "Valencia CF",
+  "expenditure": 10.4,
+  "income": 25.9,
+  "net": -15.499999999999998
+ },
+ {
+  "season": "2023/24",
+  "club": "Real Betis Balompié",
+  "expenditure": 10.0,
+  "income": 53.5,
+  "net": -43.5
+ },
+ {
+  "season": "2023/24",
+  "club": "Deportivo Alavés",
+  "expenditure": 9.8,
+  "income": 2.5,
+  "net": 7.300000000000001
+ },
+ {
+  "season": "2023/24",
+  "club": "CA Osasuna",
+  "expenditure": 7.0,
+  "income": 0.1,
+  "net": 6.9
+ },
+ {
+  "season": "2023/24",
+  "club": "Cádiz CF",
+  "expenditure": 6.0,
+  "income": 10.0,
+  "net": -4.0
+ },
+ {
+  "season": "2023/24",
+  "club": "UD Las Palmas",
+  "expenditure": 4.8,
+  "income": 0.0,
+  "net": 4.8
+ },
+ {
+  "season": "2023/24",
+  "club": "FC Barcelona",
+  "expenditure": 3.4,
+  "income": 131.7,
+  "net": -128.29999999999998
+ },
+ {
+  "season": "2023/24",
+  "club": "Athletic Bilbao",
+  "expenditure": 0.0,
+  "income": 0.0,
+  "net": 0.0
+ },
+ {
+  "season": "2024/25",
+  "club": "Atlético de Madrid",
+  "expenditure": 188.0,
+  "income": 114.98,
+  "net": 73.02
+ },
+ {
+  "season": "2024/25",
+  "club": "Villarreal CF",
+  "expenditure": 68.0,
+  "income": 74.5,
+  "net": -6.5
+ },
+ {
+  "season": "2024/25",
+  "club": "FC Barcelona",
+  "expenditure": 66.5,
+  "income": 41.3,
+  "net": 25.200000000000003
+ },
+ {
+  "season": "2024/25",
+  "club": "Girona FC",
+  "expenditure": 49.5,
+  "income": 70.4,
+  "net": -20.900000000000006
+ },
+ {
+  "season": "2024/25",
+  "club": "Real Madrid",
+  "expenditure": 49.0,
+  "income": 82.0,
+  "net": -33.0
+ },
+ {
+  "season": "2024/25",
+  "club": "Real Sociedad",
+  "expenditure": 45.2,
+  "income": 69.85,
+  "net": -24.64999999999999
+ },
+ {
+  "season": "2024/25",
+  "club": "Real Betis Balompié",
+  "expenditure": 28.05,
+  "income": 48.82,
+  "net": -20.77
+ },
+ {
+  "season": "2024/25",
+  "club": "Real Valladolid CF",
+  "expenditure": 15.95,
+  "income": 9.1,
+  "net": 6.85
+ },
+ {
+  "season": "2024/25",
+  "club": "Athletic Bilbao",
+  "expenditure": 15.0,
+  "income": 8.5,
+  "net": 6.5
+ },
+ {
+  "season": "2024/25",
+  "club": "Sevilla FC",
+  "expenditure": 12.0,
+  "income": 28.35,
+  "net": -16.35
+ },
+ {
+  "season": "2024/25",
+  "club": "Deportivo Alavés",
+  "expenditure": 11.0,
+  "income": 13.87,
+  "net": -2.869999999999999
+ },
+ {
+  "season": "2024/25",
+  "club": "Getafe CF",
+  "expenditure": 9.2,
+  "income": 33.6,
+  "net": -24.400000000000002
+ },
+ {
+  "season": "2024/25",
+  "club": "CA Osasuna",
+  "expenditure": 8.55,
+  "income": 8.75,
+  "net": -0.1999999999999993
+ },
+ {
+  "season": "2024/25",
+  "club": "Celta de Vigo",
+  "expenditure": 7.0,
+  "income": 3.0,
+  "net": 4.0
+ },
+ {
+  "season": "2024/25",
+  "club": "UD Las Palmas",
+  "expenditure": 4.0,
+  "income": 8.23,
+  "net": -4.23
+ },
+ {
+  "season": "2024/25",
+  "club": "CD Leganés",
+  "expenditure": 3.21,
+  "income": 4.0,
+  "net": -0.79
+ },
+ {
+  "season": "2024/25",
+  "club": "RCD Mallorca",
+  "expenditure": 2.35,
+  "income": 14.0,
+  "net": -11.65
+ },
+ {
+  "season": "2024/25",
+  "club": "Valencia CF",
+  "expenditure": 1.37,
+  "income": 30.0,
+  "net": -28.63
+ },
+ {
+  "season": "2024/25",
+  "club": "RCD Espanyol Barcelona",
+  "expenditure": 0.9,
+  "income": 1.55,
+  "net": -0.65
+ },
+ {
+  "season": "2024/25",
+  "club": "Rayo Vallecano",
+  "expenditure": 0.0,
+  "income": 2.0,
+  "net": -2.0
+ },
+ {
+  "season": "2025/26",
+  "club": "Atlético de Madrid",
+  "expenditure": 176.95,
+  "income": 68.0,
+  "net": 108.94999999999999
+ },
+ {
+  "season": "2025/26",
+  "club": "Real Madrid",
+  "expenditure": 167.5,
+  "income": 39.5,
+  "net": 128.0
+ },
+ {
+  "season": "2025/26",
+  "club": "Villarreal CF",
+  "expenditure": 102.0,
+  "income": 108.0,
+  "net": -6.0
+ },
+ {
+  "season": "2025/26",
+  "club": "Real Betis Balompié",
+  "expenditure": 60.5,
+  "income": 61.63,
+  "net": -1.1300000000000026
+ },
+ {
+  "season": "2025/26",
+  "club": "FC Barcelona",
+  "expenditure": 27.5,
+  "income": 23.0,
+  "net": 4.5
+ },
+ {
+  "season": "2025/26",
+  "club": "Girona FC",
+  "expenditure": 27.2,
+  "income": 58.0,
+  "net": -30.8
+ },
+ {
+  "season": "2025/26",
+  "club": "CA Osasuna",
+  "expenditure": 25.0,
+  "income": 12.0,
+  "net": 13.0
+ },
+ {
+  "season": "2025/26",
+  "club": "Athletic Bilbao",
+  "expenditure": 22.0,
+  "income": 4.2,
+  "net": 17.8
+ },
+ {
+  "season": "2025/26",
+  "club": "Real Sociedad",
+  "expenditure": 21.5,
+  "income": 80.0,
+  "net": -58.5
+ },
+ {
+  "season": "2025/26",
+  "club": "Elche CF",
+  "expenditure": 19.25,
+  "income": 14.5,
+  "net": 4.75
+ },
+ {
+  "season": "2025/26",
+  "club": "RCD Espanyol Barcelona",
+  "expenditure": 14.2,
+  "income": 25.0,
+  "net": -10.8
+ },
+ {
+  "season": "2025/26",
+  "club": "Celta de Vigo",
+  "expenditure": 14.0,
+  "income": 53.25,
+  "net": -39.25
+ },
+ {
+  "season": "2025/26",
+  "club": "RCD Mallorca",
+  "expenditure": 13.3,
+  "income": 9.6,
+  "net": 3.700000000000001
+ },
+ {
+  "season": "2025/26",
+  "club": "Valencia CF",
+  "expenditure": 11.5,
+  "income": 26.13,
+  "net": -14.629999999999999
+ },
+ {
+  "season": "2025/26",
+  "club": "Deportivo Alavés",
+  "expenditure": 10.12,
+  "income": 24.0,
+  "net": -13.88
+ },
+ {
+  "season": "2025/26",
+  "club": "Rayo Vallecano",
+  "expenditure": 7.1,
+  "income": 0.0,
+  "net": 7.1
+ },
+ {
+  "season": "2025/26",
+  "club": "Levante UD",
+  "expenditure": 5.0,
+  "income": 5.5,
+  "net": -0.5
+ },
+ {
+  "season": "2025/26",
+  "club": "Real Oviedo",
+  "expenditure": 4.0,
+  "income": 0.0,
+  "net": 4.0
+ },
+ {
+  "season": "2025/26",
+  "club": "Getafe CF",
+  "expenditure": 1.8,
+  "income": 12.6,
+  "net": -10.799999999999999
+ },
+ {
+  "season": "2025/26",
+  "club": "Sevilla FC",
+  "expenditure": 0.25,
+  "income": 55.0,
+  "net": -54.75
+ },
+ {
+  "season": "2026/27",
+  "club": "Real Madrid",
+  "expenditure": 225.0,
+  "income": 58.5,
+  "net": 166.5
+ },
+ {
+  "season": "2026/27",
+  "club": "Atlético de Madrid",
+  "expenditure": 102.0,
+  "income": 34.0,
+  "net": 68.0
+ },
+ {
+  "season": "2026/27",
+  "club": "FC Barcelona",
+  "expenditure": 100.5,
+  "income": 14.0,
+  "net": 86.5
+ },
+ {
+  "season": "2026/27",
+  "club": "Deportivo A Coruña",
+  "expenditure": 26.0,
+  "income": 0.5,
+  "net": 25.5
+ },
+ {
+  "season": "2026/27",
+  "club": "Getafe CF",
+  "expenditure": 19.5,
+  "income": 14.1,
+  "net": 5.4
+ },
+ {
+  "season": "2026/27",
+  "club": "Real Betis Balompié",
+  "expenditure": 14.5,
+  "income": 27.83,
+  "net": -13.329999999999998
+ },
+ {
+  "season": "2026/27",
+  "club": "Deportivo Alavés",
+  "expenditure": 13.0,
+  "income": 6.0,
+  "net": 7.0
+ },
+ {
+  "season": "2026/27",
+  "club": "Elche CF",
+  "expenditure": 12.0,
+  "income": 25.0,
+  "net": -13.0
+ },
+ {
+  "season": "2026/27",
+  "club": "Rayo Vallecano",
+  "expenditure": 9.68,
+  "income": 42.4,
+  "net": -32.72
+ },
+ {
+  "season": "2026/27",
+  "club": "Sevilla FC",
+  "expenditure": 8.5,
+  "income": 31.0,
+  "net": -22.5
+ },
+ {
+  "season": "2026/27",
+  "club": "Racing Santander",
+  "expenditure": 8.5,
+  "income": 1.6,
+  "net": 6.9
+ },
+ {
+  "season": "2026/27",
+  "club": "CA Osasuna",
+  "expenditure": 7.0,
+  "income": 40.5,
+  "net": -33.5
+ },
+ {
+  "season": "2026/27",
+  "club": "RCD Espanyol Barcelona",
+  "expenditure": 5.25,
+  "income": 0.0,
+  "net": 5.25
+ },
+ {
+  "season": "2026/27",
+  "club": "Valencia CF",
+  "expenditure": 4.0,
+  "income": 1.75,
+  "net": 2.25
+ },
+ {
+  "season": "2026/27",
+  "club": "Levante UD",
+  "expenditure": 3.1,
+  "income": 25.0,
+  "net": -21.9
+ },
+ {
+  "season": "2026/27",
+  "club": "Villarreal CF",
+  "expenditure": 1.5,
+  "income": 2.9,
+  "net": -1.4
+ },
+ {
+  "season": "2026/27",
+  "club": "Celta de Vigo",
+  "expenditure": 0.3,
+  "income": 0.35,
+  "net": -0.04999999999999999
+ },
+ {
+  "season": "2026/27",
+  "club": "Málaga CF",
+  "expenditure": 0.3,
+  "income": 0.0,
+  "net": 0.3
+ },
+ {
+  "season": "2026/27",
+  "club": "Athletic Bilbao",
+  "expenditure": 0.0,
+  "income": 10.5,
+  "net": -10.5
+ },
+ {
+  "season": "2026/27",
+  "club": "Real Sociedad",
+  "expenditure": 0.0,
+  "income": 6.0,
+  "net": -6.0
+ }
+]

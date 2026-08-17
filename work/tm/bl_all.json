@@ -1,0 +1,758 @@
+[
+ {
+  "season": "2021/22",
+  "club": "RB Leipzig",
+  "expenditure": 126.22,
+  "income": 112.0,
+  "net": 14.219999999999999
+ },
+ {
+  "season": "2021/22",
+  "club": "VfL Wolfsburg",
+  "expenditure": 58.1,
+  "income": 5.2,
+  "net": 52.9
+ },
+ {
+  "season": "2021/22",
+  "club": "Bayern Munich",
+  "expenditure": 57.5,
+  "income": 4.0,
+  "net": 53.5
+ },
+ {
+  "season": "2021/22",
+  "club": "[Bayer 04 Leverkusen](https://www.transfermarkt.com/bayer-04-leverkusen/transfers/verein/15/saison_id/2021 \"Bayer 04 Leverkusen\")",
+  "expenditure": 52.85,
+  "income": 42.3,
+  "net": 10.550000000000004
+ },
+ {
+  "season": "2021/22",
+  "club": "Borussia Dortmund",
+  "expenditure": 45.0,
+  "income": 109.0,
+  "net": -64.0
+ },
+ {
+  "season": "2021/22",
+  "club": "Hertha BSC",
+  "expenditure": 25.6,
+  "income": 57.5,
+  "net": -31.9
+ },
+ {
+  "season": "2021/22",
+  "club": "VfB Stuttgart",
+  "expenditure": 16.95,
+  "income": 43.22,
+  "net": -26.27
+ },
+ {
+  "season": "2021/22",
+  "club": "[1.FC Union Berlin](https://www.transfermarkt.com/1-fc-union-berlin/transfers/verein/89/saison_id/2021 \"1.FC Union Berlin\")",
+  "expenditure": 16.45,
+  "income": 8.85,
+  "net": 7.6
+ },
+ {
+  "season": "2021/22",
+  "club": "Eintracht Frankfurt",
+  "expenditure": 14.39,
+  "income": 27.9,
+  "net": -13.509999999999998
+ },
+ {
+  "season": "2021/22",
+  "club": "Borussia Mönchengladbach",
+  "expenditure": 11.5,
+  "income": 0.1,
+  "net": 11.4
+ },
+ {
+  "season": "2021/22",
+  "club": "FC Augsburg",
+  "expenditure": 7.7,
+  "income": 15.3,
+  "net": -7.6000000000000005
+ },
+ {
+  "season": "2021/22",
+  "club": "[1.FSV Mainz 05](https://www.transfermarkt.com/1-fsv-mainz-05/transfers/verein/39/saison_id/2021 \"1.FSV Mainz 05\")",
+  "expenditure": 7.6,
+  "income": 7.05,
+  "net": 0.5499999999999998
+ },
+ {
+  "season": "2021/22",
+  "club": "Arminia Bielefeld",
+  "expenditure": 6.28,
+  "income": 0.5,
+  "net": 5.78
+ },
+ {
+  "season": "2021/22",
+  "club": "SC Freiburg",
+  "expenditure": 5.0,
+  "income": 14.4,
+  "net": -9.4
+ },
+ {
+  "season": "2021/22",
+  "club": "SpVgg Greuther Fürth",
+  "expenditure": 1.3,
+  "income": 4.5,
+  "net": -3.2
+ },
+ {
+  "season": "2021/22",
+  "club": "[1.FC Köln](https://www.transfermarkt.com/1-fc-koln/transfers/verein/3/saison_id/2021 \"1.FC Köln\")",
+  "expenditure": 0.25,
+  "income": 23.4,
+  "net": -23.15
+ },
+ {
+  "season": "2021/22",
+  "club": "VfL Bochum",
+  "expenditure": 0.0,
+  "income": 0.35,
+  "net": -0.35
+ },
+ {
+  "season": "2021/22",
+  "club": "[TSG 1899 Hoffenheim](https://www.transfermarkt.com/tsg-1899-hoffenheim/transfers/verein/533/saison_id/2021 \"TSG 1899 Hoffenheim\")",
+  "expenditure": 0.0,
+  "income": 0.55,
+  "net": -0.55
+ },
+ {
+  "season": "2022/23",
+  "club": "Bayern Munich",
+  "expenditure": 137.5,
+  "income": 121.9,
+  "net": 15.599999999999994
+ },
+ {
+  "season": "2022/23",
+  "club": "Borussia Dortmund",
+  "expenditure": 91.1,
+  "income": 81.5,
+  "net": 9.599999999999994
+ },
+ {
+  "season": "2022/23",
+  "club": "RB Leipzig",
+  "expenditure": 59.5,
+  "income": 82.72,
+  "net": -23.22
+ },
+ {
+  "season": "2022/23",
+  "club": "VfL Wolfsburg",
+  "expenditure": 35.75,
+  "income": 21.08,
+  "net": 14.670000000000002
+ },
+ {
+  "season": "2022/23",
+  "club": "Eintracht Frankfurt",
+  "expenditure": 23.2,
+  "income": 20.89,
+  "net": 2.3099999999999987
+ },
+ {
+  "season": "2022/23",
+  "club": "[TSG 1899 Hoffenheim](https://www.transfermarkt.com/tsg-1899-hoffenheim/transfers/verein/533/saison_id/2022 \"TSG 1899 Hoffenheim\")",
+  "expenditure": 19.5,
+  "income": 33.05,
+  "net": -13.549999999999997
+ },
+ {
+  "season": "2022/23",
+  "club": "SC Freiburg",
+  "expenditure": 17.8,
+  "income": 22.63,
+  "net": -4.829999999999998
+ },
+ {
+  "season": "2022/23",
+  "club": "[1.FSV Mainz 05](https://www.transfermarkt.com/1-fsv-mainz-05/transfers/verein/39/saison_id/2022 \"1.FSV Mainz 05\")",
+  "expenditure": 15.3,
+  "income": 28.05,
+  "net": -12.75
+ },
+ {
+  "season": "2022/23",
+  "club": "Borussia Mönchengladbach",
+  "expenditure": 15.0,
+  "income": 14.0,
+  "net": 1.0
+ },
+ {
+  "season": "2022/23",
+  "club": "[1.FC Union Berlin](https://www.transfermarkt.com/1-fc-union-berlin/transfers/verein/89/saison_id/2022 \"1.FC Union Berlin\")",
+  "expenditure": 13.5,
+  "income": 24.42,
+  "net": -10.920000000000002
+ },
+ {
+  "season": "2022/23",
+  "club": "VfB Stuttgart",
+  "expenditure": 13.35,
+  "income": 38.0,
+  "net": -24.65
+ },
+ {
+  "season": "2022/23",
+  "club": "[Bayer 04 Leverkusen](https://www.transfermarkt.com/bayer-04-leverkusen/transfers/verein/15/saison_id/2022 \"Bayer 04 Leverkusen\")",
+  "expenditure": 13.0,
+  "income": 9.2,
+  "net": 3.8000000000000007
+ },
+ {
+  "season": "2022/23",
+  "club": "FC Augsburg",
+  "expenditure": 9.3,
+  "income": 0.9,
+  "net": 8.4
+ },
+ {
+  "season": "2022/23",
+  "club": "[FC Schalke 04](https://www.transfermarkt.com/fc-schalke-04/transfers/verein/33/saison_id/2022 \"FC Schalke 04\")",
+  "expenditure": 8.18,
+  "income": 24.05,
+  "net": -15.870000000000001
+ },
+ {
+  "season": "2022/23",
+  "club": "Hertha BSC",
+  "expenditure": 7.7,
+  "income": 22.95,
+  "net": -15.25
+ },
+ {
+  "season": "2022/23",
+  "club": "[1.FC Köln](https://www.transfermarkt.com/1-fc-koln/transfers/verein/3/saison_id/2022 \"1.FC Köln\")",
+  "expenditure": 7.25,
+  "income": 13.32,
+  "net": -6.07
+ },
+ {
+  "season": "2022/23",
+  "club": "SV Werder Bremen",
+  "expenditure": 4.0,
+  "income": 2.95,
+  "net": 1.0499999999999998
+ },
+ {
+  "season": "2022/23",
+  "club": "VfL Bochum",
+  "expenditure": 1.65,
+  "income": 17.0,
+  "net": -15.35
+ },
+ {
+  "season": "2023/24",
+  "club": "RB Leipzig",
+  "expenditure": 163.15,
+  "income": 239.95,
+  "net": -76.79999999999998
+ },
+ {
+  "season": "2023/24",
+  "club": "Bayern Munich",
+  "expenditure": 150.0,
+  "income": 178.42,
+  "net": -28.419999999999987
+ },
+ {
+  "season": "2023/24",
+  "club": "[Bayer 04 Leverkusen](https://www.transfermarkt.com/bayer-04-leverkusen/transfers/verein/15/saison_id/2023 \"Bayer 04 Leverkusen\")",
+  "expenditure": 82.9,
+  "income": 67.5,
+  "net": 15.400000000000006
+ },
+ {
+  "season": "2023/24",
+  "club": "VfL Wolfsburg",
+  "expenditure": 73.8,
+  "income": 72.1,
+  "net": 1.7000000000000028
+ },
+ {
+  "season": "2023/24",
+  "club": "Borussia Dortmund",
+  "expenditure": 66.25,
+  "income": 136.35,
+  "net": -70.1
+ },
+ {
+  "season": "2023/24",
+  "club": "Eintracht Frankfurt",
+  "expenditure": 60.8,
+  "income": 142.5,
+  "net": -81.7
+ },
+ {
+  "season": "2023/24",
+  "club": "[TSG 1899 Hoffenheim](https://www.transfermarkt.com/tsg-1899-hoffenheim/transfers/verein/533/saison_id/2023 \"TSG 1899 Hoffenheim\")",
+  "expenditure": 44.8,
+  "income": 37.5,
+  "net": 7.299999999999997
+ },
+ {
+  "season": "2023/24",
+  "club": "[1.FC Union Berlin](https://www.transfermarkt.com/1-fc-union-berlin/transfers/verein/89/saison_id/2023 \"1.FC Union Berlin\")",
+  "expenditure": 31.5,
+  "income": 2.65,
+  "net": 28.85
+ },
+ {
+  "season": "2023/24",
+  "club": "Borussia Mönchengladbach",
+  "expenditure": 29.48,
+  "income": 25.0,
+  "net": 4.48
+ },
+ {
+  "season": "2023/24",
+  "club": "VfB Stuttgart",
+  "expenditure": 24.45,
+  "income": 49.9,
+  "net": -25.45
+ },
+ {
+  "season": "2023/24",
+  "club": "FC Augsburg",
+  "expenditure": 9.65,
+  "income": 27.1,
+  "net": -17.450000000000003
+ },
+ {
+  "season": "2023/24",
+  "club": "[1.FSV Mainz 05](https://www.transfermarkt.com/1-fsv-mainz-05/transfers/verein/39/saison_id/2023 \"1.FSV Mainz 05\")",
+  "expenditure": 9.0,
+  "income": 24.55,
+  "net": -15.55
+ },
+ {
+  "season": "2023/24",
+  "club": "SC Freiburg",
+  "expenditure": 7.5,
+  "income": 42.8,
+  "net": -35.3
+ },
+ {
+  "season": "2023/24",
+  "club": "SV Werder Bremen",
+  "expenditure": 6.5,
+  "income": 31.06,
+  "net": -24.56
+ },
+ {
+  "season": "2023/24",
+  "club": "[SV Darmstadt 98](https://www.transfermarkt.com/sv-darmstadt-98/transfers/verein/105/saison_id/2023 \"SV Darmstadt 98\")",
+  "expenditure": 4.1,
+  "income": 2.2,
+  "net": 1.8999999999999995
+ },
+ {
+  "season": "2023/24",
+  "club": "[1.FC Köln](https://www.transfermarkt.com/1-fc-koln/transfers/verein/3/saison_id/2023 \"1.FC Köln\")",
+  "expenditure": 2.5,
+  "income": 3.1,
+  "net": -0.6000000000000001
+ },
+ {
+  "season": "2023/24",
+  "club": "VfL Bochum",
+  "expenditure": 2.45,
+  "income": 0.0,
+  "net": 2.45
+ },
+ {
+  "season": "2023/24",
+  "club": "[1.FC Heidenheim 1846](https://www.transfermarkt.com/1-fc-heidenheim-1846/transfers/verein/2036/saison_id/2023 \"1.FC Heidenheim 1846\")",
+  "expenditure": 2.3,
+  "income": 0.0,
+  "net": 2.3
+ },
+ {
+  "season": "2024/25",
+  "club": "Bayern Munich",
+  "expenditure": 142.0,
+  "income": 74.35,
+  "net": 67.65
+ },
+ {
+  "season": "2024/25",
+  "club": "Borussia Dortmund",
+  "expenditure": 81.0,
+  "income": 33.6,
+  "net": 47.4
+ },
+ {
+  "season": "2024/25",
+  "club": "VfB Stuttgart",
+  "expenditure": 76.97,
+  "income": 67.12,
+  "net": 9.849999999999994
+ },
+ {
+  "season": "2024/25",
+  "club": "RB Leipzig",
+  "expenditure": 64.0,
+  "income": 69.2,
+  "net": -5.200000000000003
+ },
+ {
+  "season": "2024/25",
+  "club": "[TSG 1899 Hoffenheim](https://www.transfermarkt.com/tsg-1899-hoffenheim/transfers/verein/533/saison_id/2024 \"TSG 1899 Hoffenheim\")",
+  "expenditure": 60.5,
+  "income": 29.8,
+  "net": 30.7
+ },
+ {
+  "season": "2024/25",
+  "club": "[Bayer 04 Leverkusen](https://www.transfermarkt.com/bayer-04-leverkusen/transfers/verein/15/saison_id/2024 \"Bayer 04 Leverkusen\")",
+  "expenditure": 53.0,
+  "income": 33.55,
+  "net": 19.450000000000003
+ },
+ {
+  "season": "2024/25",
+  "club": "Eintracht Frankfurt",
+  "expenditure": 51.85,
+  "income": 46.54,
+  "net": 5.310000000000002
+ },
+ {
+  "season": "2024/25",
+  "club": "VfL Wolfsburg",
+  "expenditure": 31.5,
+  "income": 20.95,
+  "net": 10.55
+ },
+ {
+  "season": "2024/25",
+  "club": "FC Augsburg",
+  "expenditure": 14.9,
+  "income": 41.65,
+  "net": -26.75
+ },
+ {
+  "season": "2024/25",
+  "club": "[1.FC Union Berlin](https://www.transfermarkt.com/1-fc-union-berlin/transfers/verein/89/saison_id/2024 \"1.FC Union Berlin\")",
+  "expenditure": 13.0,
+  "income": 17.8,
+  "net": -4.800000000000001
+ },
+ {
+  "season": "2024/25",
+  "club": "SC Freiburg",
+  "expenditure": 10.8,
+  "income": 11.7,
+  "net": -0.8999999999999986
+ },
+ {
+  "season": "2024/25",
+  "club": "[1.FSV Mainz 05](https://www.transfermarkt.com/1-fsv-mainz-05/transfers/verein/39/saison_id/2024 \"1.FSV Mainz 05\")",
+  "expenditure": 9.4,
+  "income": 36.8,
+  "net": -27.4
+ },
+ {
+  "season": "2024/25",
+  "club": "Borussia Mönchengladbach",
+  "expenditure": 8.0,
+  "income": 18.3,
+  "net": -10.3
+ },
+ {
+  "season": "2024/25",
+  "club": "SV Werder Bremen",
+  "expenditure": 6.83,
+  "income": 5.7,
+  "net": 1.13
+ },
+ {
+  "season": "2024/25",
+  "club": "[1.FC Heidenheim 1846](https://www.transfermarkt.com/1-fc-heidenheim-1846/transfers/verein/2036/saison_id/2024 \"1.FC Heidenheim 1846\")",
+  "expenditure": 6.05,
+  "income": 15.0,
+  "net": -8.95
+ },
+ {
+  "season": "2024/25",
+  "club": "Holstein Kiel",
+  "expenditure": 3.4,
+  "income": 1.0,
+  "net": 2.4
+ },
+ {
+  "season": "2024/25",
+  "club": "FC St. Pauli",
+  "expenditure": 1.8,
+  "income": 1.5,
+  "net": 0.30000000000000004
+ },
+ {
+  "season": "2024/25",
+  "club": "VfL Bochum",
+  "expenditure": 0.4,
+  "income": 4.8,
+  "net": -4.3999999999999995
+ },
+ {
+  "season": "2025/26",
+  "club": "[Bayer 04 Leverkusen](https://www.transfermarkt.com/bayer-04-leverkusen/transfers/verein/15/saison_id/2025 \"Bayer 04 Leverkusen\")",
+  "expenditure": 198.15,
+  "income": 228.8,
+  "net": -30.650000000000006
+ },
+ {
+  "season": "2025/26",
+  "club": "RB Leipzig",
+  "expenditure": 141.6,
+  "income": 195.05,
+  "net": -53.45000000000002
+ },
+ {
+  "season": "2025/26",
+  "club": "Borussia Dortmund",
+  "expenditure": 99.7,
+  "income": 72.75,
+  "net": 26.950000000000003
+ },
+ {
+  "season": "2025/26",
+  "club": "Bayern Munich",
+  "expenditure": 88.8,
+  "income": 98.7,
+  "net": -9.900000000000006
+ },
+ {
+  "season": "2025/26",
+  "club": "Eintracht Frankfurt",
+  "expenditure": 54.0,
+  "income": 126.7,
+  "net": -72.7
+ },
+ {
+  "season": "2025/26",
+  "club": "VfB Stuttgart",
+  "expenditure": 52.0,
+  "income": 115.65,
+  "net": -63.650000000000006
+ },
+ {
+  "season": "2025/26",
+  "club": "VfL Wolfsburg",
+  "expenditure": 41.65,
+  "income": 36.92,
+  "net": 4.729999999999997
+ },
+ {
+  "season": "2025/26",
+  "club": "SC Freiburg",
+  "expenditure": 32.7,
+  "income": 29.4,
+  "net": 3.3000000000000043
+ },
+ {
+  "season": "2025/26",
+  "club": "[1.FC Köln](https://www.transfermarkt.com/1-fc-koln/transfers/verein/3/saison_id/2025 \"1.FC Köln\")",
+  "expenditure": 24.43,
+  "income": 12.4,
+  "net": 12.03
+ },
+ {
+  "season": "2025/26",
+  "club": "FC Augsburg",
+  "expenditure": 24.4,
+  "income": 13.1,
+  "net": 11.299999999999999
+ },
+ {
+  "season": "2025/26",
+  "club": "[TSG 1899 Hoffenheim](https://www.transfermarkt.com/tsg-1899-hoffenheim/transfers/verein/533/saison_id/2025 \"TSG 1899 Hoffenheim\")",
+  "expenditure": 22.75,
+  "income": 27.4,
+  "net": -4.649999999999999
+ },
+ {
+  "season": "2025/26",
+  "club": "[1.FC Union Berlin](https://www.transfermarkt.com/1-fc-union-berlin/transfers/verein/89/saison_id/2025 \"1.FC Union Berlin\")",
+  "expenditure": 18.1,
+  "income": 18.3,
+  "net": -0.1999999999999993
+ },
+ {
+  "season": "2025/26",
+  "club": "Borussia Mönchengladbach",
+  "expenditure": 17.25,
+  "income": 24.25,
+  "net": -7.0
+ },
+ {
+  "season": "2025/26",
+  "club": "[1.FSV Mainz 05](https://www.transfermarkt.com/1-fsv-mainz-05/transfers/verein/39/saison_id/2025 \"1.FSV Mainz 05\")",
+  "expenditure": 14.2,
+  "income": 24.5,
+  "net": -10.3
+ },
+ {
+  "season": "2025/26",
+  "club": "FC St. Pauli",
+  "expenditure": 13.5,
+  "income": 12.05,
+  "net": 1.4499999999999993
+ },
+ {
+  "season": "2025/26",
+  "club": "Hamburger SV",
+  "expenditure": 10.05,
+  "income": 7.17,
+  "net": 2.880000000000001
+ },
+ {
+  "season": "2025/26",
+  "club": "SV Werder Bremen",
+  "expenditure": 10.0,
+  "income": 8.5,
+  "net": 1.5
+ },
+ {
+  "season": "2025/26",
+  "club": "[1.FC Heidenheim 1846](https://www.transfermarkt.com/1-fc-heidenheim-1846/transfers/verein/2036/saison_id/2025 \"1.FC Heidenheim 1846\")",
+  "expenditure": 0.0,
+  "income": 9.0,
+  "net": -9.0
+ },
+ {
+  "season": "2026/27",
+  "club": "Bayern Munich",
+  "expenditure": 106.95,
+  "income": 37.25,
+  "net": 69.7
+ },
+ {
+  "season": "2026/27",
+  "club": "[Bayer 04 Leverkusen](https://www.transfermarkt.com/bayer-04-leverkusen/transfers/verein/15/saison_id/2026 \"Bayer 04 Leverkusen\")",
+  "expenditure": 99.0,
+  "income": 110.35,
+  "net": -11.349999999999994
+ },
+ {
+  "season": "2026/27",
+  "club": "[TSG 1899 Hoffenheim](https://www.transfermarkt.com/tsg-1899-hoffenheim/transfers/verein/533/saison_id/2026 \"TSG 1899 Hoffenheim\")",
+  "expenditure": 66.2,
+  "income": 70.7,
+  "net": -4.5
+ },
+ {
+  "season": "2026/27",
+  "club": "Borussia Dortmund",
+  "expenditure": 60.5,
+  "income": 38.5,
+  "net": 22.0
+ },
+ {
+  "season": "2026/27",
+  "club": "VfB Stuttgart",
+  "expenditure": 55.0,
+  "income": 0.8,
+  "net": 54.2
+ },
+ {
+  "season": "2026/27",
+  "club": "RB Leipzig",
+  "expenditure": 45.5,
+  "income": 169.25,
+  "net": -123.75
+ },
+ {
+  "season": "2026/27",
+  "club": "SC Freiburg",
+  "expenditure": 36.0,
+  "income": 87.15,
+  "net": -51.150000000000006
+ },
+ {
+  "season": "2026/27",
+  "club": "Eintracht Frankfurt",
+  "expenditure": 30.3,
+  "income": 76.25,
+  "net": -45.95
+ },
+ {
+  "season": "2026/27",
+  "club": "[1.FC Köln](https://www.transfermarkt.com/1-fc-koln/transfers/verein/3/saison_id/2026 \"1.FC Köln\")",
+  "expenditure": 23.65,
+  "income": 18.0,
+  "net": 5.649999999999999
+ },
+ {
+  "season": "2026/27",
+  "club": "Borussia Mönchengladbach",
+  "expenditure": 12.5,
+  "income": 24.25,
+  "net": -11.75
+ },
+ {
+  "season": "2026/27",
+  "club": "[SV 07 Elversberg](https://www.transfermarkt.com/sv-07-elversberg/transfers/verein/64/saison_id/2026 \"SV 07 Elversberg\")",
+  "expenditure": 11.1,
+  "income": 0.0,
+  "net": 11.1
+ },
+ {
+  "season": "2026/27",
+  "club": "FC Augsburg",
+  "expenditure": 10.8,
+  "income": 9.65,
+  "net": 1.1500000000000004
+ },
+ {
+  "season": "2026/27",
+  "club": "Hamburger SV",
+  "expenditure": 10.5,
+  "income": 3.3,
+  "net": 7.2
+ },
+ {
+  "season": "2026/27",
+  "club": "[1.FSV Mainz 05](https://www.transfermarkt.com/1-fsv-mainz-05/transfers/verein/39/saison_id/2026 \"1.FSV Mainz 05\")",
+  "expenditure": 9.0,
+  "income": 10.2,
+  "net": -1.1999999999999993
+ },
+ {
+  "season": "2026/27",
+  "club": "SV Werder Bremen",
+  "expenditure": 6.7,
+  "income": 20.5,
+  "net": -13.8
+ },
+ {
+  "season": "2026/27",
+  "club": "[FC Schalke 04](https://www.transfermarkt.com/fc-schalke-04/transfers/verein/33/saison_id/2026 \"FC Schalke 04\")",
+  "expenditure": 2.65,
+  "income": 0.2,
+  "net": 2.4499999999999997
+ },
+ {
+  "season": "2026/27",
+  "club": "[SC Paderborn 07](https://www.transfermarkt.com/sc-paderborn-07/transfers/verein/127/saison_id/2026 \"SC Paderborn 07\")",
+  "expenditure": 2.1,
+  "income": 5.25,
+  "net": -3.15
+ },
+ {
+  "season": "2026/27",
+  "club": "[1.FC Union Berlin](https://www.transfermarkt.com/1-fc-union-berlin/transfers/verein/89/saison_id/2026 \"1.FC Union Berlin\")",
+  "expenditure": 1.5,
+  "income": 1.9,
+  "net": -0.3999999999999999
+ }
+]

@@ -1,0 +1,30 @@
+{
+  "comment": "评分权重配置。market=市场赔率基准权重；各修正因子强度可调。",
+  "goal": {
+    "lambda_max": 4.0,
+    "attack_factor_strength": 0.25,
+    "opp_defense_factor_strength": 0.25,
+    "home_bonus": 0.12,
+    "away_penalty": 0.12,
+    "invest_factor_strength": 0.10,
+    "invest_scale_m": 100.0,
+    "rain_threshold_mm": 5.0,
+    "rain_factor_strength": 0.06
+  },
+  "unbeaten": {
+    "defense_factor_strength": 0.15,
+    "opp_attack_factor_strength": 0.15,
+    "home_bonus": 0.05,
+    "away_penalty": 0.05,
+    "clean_sheet_baseline": 0.30,
+    "clean_sheet_factor_strength": 0.12
+  },
+  "rest": {
+    "fatigue_threshold_days": 4,
+    "fatigue_factor": 0.95
+  },
+  "neutral_lambda_team": 1.35,
+  "neutral_p_unbeaten": 0.5,
+  "neutral_gf_avg": 1.3,
+  "neutral_ga_avg": 1.3
+}
